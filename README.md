@@ -69,17 +69,38 @@ board entry.
 | `code/sim_*.py`, `export_*.py`, `performance.py`, `optics_sim.py` | ngspice / LTspice simulations, performance and optics estimates |
 | `code/gds1022_grab.py`, `scan.py`, `sweep.py` | GW Instek GDS-1022 capture over USB, step-and-stare and hand-held angular sweeps |
 | `code/calibration/` | FWHM-centre timing analysis and range calibration |
-| `code/concept_fig.py`, `concept_tof_fig.py`, `slide_boards.py` | talk figures |
+| `code/concept_fig.py`, `concept_tof_fig.py`, `slide_boards.py`, `readme_figs.py` | talk and README figures |
 | `sims/` | LTspice `.asc` / ngspice `.cir` netlists, perfboard drawings |
 | `schematics/` | circuitikz source and PDF |
 | `data/` | every capture from the measurements below; see [Data](#data) |
 
 ## Results (December 2026)
 
-- **Calibration:** three known distances (0.6 to 9.5 m) give
-  delay = 432.7 ns + 7.37 ns/m × d, with residuals under 1 ns.
-- **Ranging:** the chemistry building measured ≈ 78 m and the geophysics building ≈ 42 m, aimed by hand.
-- **Sweeps:** six hand-held ±45° angular sweeps (52 frames in 18 s) mapped the surrounding buildings.
+### Range calibration
+
+![Calibration](figures/calibration.png)
+
+Each echo is normalized to its peak and timed at the centre of its full width at half
+maximum, measured from the laser's 50 % edge. This removes the bias from echo amplitude
+(a stronger echo crosses a fixed threshold earlier). Three targets at known distances
+(24 in, 290 in and a 9.455 m wall) give **delay = 432.7 ns + 7.37 ns/m × d**, with residuals
+under 1 ns. The fitted slope is about 10 % steeper than 2/c; the offset is the fixed delay of
+the electronics, cables and tubes.
+
+### Ranging real targets
+
+Aimed by hand with the large receiver aperture, the chemistry building measured
+**≈ 78 m** and the geophysics building **≈ 42 m**.
+
+### Angular sweeps
+
+![Sweeps](figures/sweeps.png)
+
+`code/sweep.py` counts down out loud, ticks once a second while the lidar is swept by
+hand from −45° to +45° over 18 s, and pulls about 3 frames a second from the scope. Each
+frame's angle comes from its time stamp. Every dot is one echo, placed at its angle and
+calibrated range, so the building faces show up as continuous walls at 40–80 m. Each sweep
+also has an interactive page in `data/scan_<name>.html`.
 
 ## Data
 
