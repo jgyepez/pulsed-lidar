@@ -1,4 +1,4 @@
-# pulsed-lidar
+# Near-infrared Pulsed LiDAR
 
 A homemade 905 nm pulsed time-of-flight lidar built on two half-size perfboards: the
 circuits, their simulations, a **perfboard layout checker and renderer**, and the scripts
@@ -16,7 +16,9 @@ the echo onto a BPW34 photodiode, and a transimpedance amplifier (gain ≈ 1.5 M
 
 ## Boards
 
-![Boards: layouts above, built boards below](figures/boards_slide.png)
+| Transmitter | Receiver |
+|---|---|
+| ![Transmitter perfboard layout](figures/tx_layout.png) | ![Receiver perfboard layout](figures/rx_layout.png) |
 
 | Board | Circuit |
 |---|---|
