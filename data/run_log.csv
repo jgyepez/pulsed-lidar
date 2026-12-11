@@ -1,0 +1,17 @@
+run,files,distance_m,distance_note,aperture,acquire,captures,notes
+wall9p455m,wall9p455m_01..05,9.455,concrete wall,medium,normal (single shot),3 distinct (03-05 identical; scope stopped updating),scope CH1=receiver CH2=laser R_sense; 0.2 V/div; 10 ns/sample; volts not checked against CAL
+wall9p455m_avg16,wall9p455m_avg16_01..10,9.455,concrete wall,medium,average 16,10,same scope settings as wall9p455m
+d24in_small_avg16,d24in_small_avg16_01..10,0.6096,24 in from the front of the detector (tube length not included) to the target,small,average 16,10,distance measured from detector front; earlier wall distance convention not recorded
+d290in_medium_avg16,d290in_medium_avg16_01..10,7.366,290 in to a wall (assumed from the detector front),medium,average 16,10,
+chem_large_avg16,chem_large_avg16_01..10,,chemistry building (unknown; handheld),large,average 16,10,ranged with FWHM-centre calibration from d24in/d290in/wall9p455m
+geo_large_avg16,geo_large_avg16_01..10,,geophysics building (unknown; handheld),large,average 16,10,ranged with FWHM-centre calibration
+clouds_large_avg256,clouds_large_avg256_01..05,,clouds (diagonal),large,average 256,5,
+dark_large_avg256,dark_large_avg256_01..05,,receiver covered (control for clouds run),large,average 256,5,electrical pickup baseline
+sky_laserblocked_avg256,sky_laserblocked_avg256_01..05,,sky (laser beam blocked; receiver open),large,average 256,5,background control for atmospheric profile
+sky_laser_avg256,sky_laser_avg256_01..05,,sky (laser on; receiver open),large,average 256,5,compare with sky_laserblocked_avg256 (that reference had the receiver in direct sun)
+sweep_test1,sweep_test1.csv + sweep_test1/ (52 CH1 frames + ref_ch2),,handheld angular sweep -45 to +45 deg over 18 s (angle by linear interpolation in time),large,normal (single shot),52,scan map scan_test1.html; ranged with FWHM-centre calibration
+sweep_sweep2,sweep_sweep2.csv + sweep_sweep2/ (52 CH1 frames + ref_ch2),,handheld angular sweep -45 to +45 deg over 18 s (angle by linear interpolation in time),large,normal (single shot),52,scan map scan_sweep2.html; ranged with FWHM-centre calibration
+sweep_sweep3,sweep_sweep3.csv + sweep_sweep3/ (52 CH1 frames + ref_ch2),,handheld angular sweep -45 to +45 deg over 18 s (angle by linear interpolation in time),large,normal (single shot),52,scan map scan_sweep3.html; ranged with FWHM-centre calibration
+sweep_sweep4,sweep_sweep4.csv + sweep_sweep4/ (52 CH1 frames + ref_ch2),,handheld angular sweep -45 to +45 deg over 18 s (angle by linear interpolation in time),large,normal (single shot),52,scan map scan_sweep4.html; ranged with FWHM-centre calibration
+sweep_sweep5_far,sweep_sweep5_far.csv + sweep_sweep5_far/ (52 CH1 frames + ref_ch2),,handheld angular sweep -45 to +45 deg over 18 s (angle by linear interpolation in time),large,normal (single shot),52,scan map scan_sweep5_far.html; ranged with FWHM-centre calibration
+sweep_sweep6,sweep_sweep6.csv + sweep_sweep6/ (52 CH1 frames + ref_ch2),,handheld angular sweep -45 to +45 deg over 18 s (angle by linear interpolation in time),large,normal (single shot),52,scan map scan_sweep6.html; ranged with FWHM-centre calibration

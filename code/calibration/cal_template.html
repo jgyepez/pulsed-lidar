@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lidar Calibration Check</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#191919);--ink:light-dark(#191919,#efefef);--mute:light-dark(#666,#9c9c9c);--rule:light-dark(#e3e3e3,#383838);
+--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);--s5:light-dark(#d6336c,#e24d8b);--s7:light-dark(#6a4ce2,#9887ef)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:clamp(20px,4vw,48px) max(4vw,16px)}
+h1{font-size:clamp(26px,3.6vw,38px);line-height:1.1;margin:0 0 10px;text-wrap:balance}
+h2{font-size:19px;margin:0 0 4px}
+.lede,.cap{color:var(--mute);max-width:70ch}.lede{margin:0 0 28px}.cap{font-size:14px;margin:8px 0 0}
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:32px}
+svg{width:100%;height:auto;display:block;overflow:visible}
+.legend svg{width:14px;height:14px;flex:none}
+svg text{fill:var(--mute);font-size:12px}
+.dl{fill:var(--ink);font-size:12.5px}
+.grid{stroke:var(--rule);stroke-width:1}.axis{stroke:var(--mute);stroke-width:1}.half{stroke:var(--mute);stroke-dasharray:3 4}
+.lab{fill:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin:6px 0 8px}.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:18px;height:3px;border-radius:2px;display:inline-block}
+.pt{cursor:pointer;outline:none}.pt:focus-visible circle:first-child{stroke:var(--ink);stroke-width:1.5}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;border-radius:6px;opacity:0;transition:opacity .1s;max-width:300px}
+.result{border-left:3px solid var(--s7);padding:4px 0 4px 14px;margin:28px 0;max-width:78ch}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:7px 12px 7px 0;border-bottom:1px solid var(--rule);white-space:nowrap}th:first-child,td:first-child,th:nth-child(3),td:nth-child(3){text-align:left}
+th{color:var(--mute);font-weight:600}
+</style></head><body><main>
+<h1>All three runs fall on one straight line, about 10% steeper than light alone predicts</h1>
+<p class="lede">Ten 16-shot averages per run, scope at 10 ns per sample. Each echo is divided by its own peak, so only its shape and timing are compared.</p>
+<div class="panels">
+<figure style="margin:0"><h2>Normalized echoes</h2>
+<div class="legend"><span><i class="sw" style="background:var(--s1)"></i>24 in, small aperture</span><span><i class="sw" style="background:var(--s2)"></i>290 in, medium</span><span><i class="sw" style="background:var(--s3)"></i>9.455 m wall, medium</span></div>
+%%A%%
+<figcaption class="cap">Mean of the ten captures, aligned to each capture's laser 50% edge. Ticks on the half-maximum line mark each FWHM centre. The far echoes rise more slowly, which drags the rising-edge time late, but the whole pulse shifts by about the right amount.</figcaption></figure>
+<figure style="margin:0"><h2>Calibration: FWHM-centre delay (ns) against distance</h2>
+<div class="legend"><span><i class="sw" style="background:var(--s7)"></i>straight-line fit, all three runs weighted equally</span><span><i class="sw" style="background:var(--mute)"></i>slope 2/c, for comparison</span></div>
+%%B%%
+<figcaption class="cap">Delay from the laser's 50% edge to the echo's FWHM centre. Aperture is ignored, so the 24 in small-aperture run counts the same as the two medium runs. Hover or tab to a point for its value.</figcaption></figure>
+</div>
+<div class="result"><p style="margin:0 0 6px"><b>Calibration line:</b> delay = %%IC%% ns + %%SL%% ns/m × distance. Every run sits within 0.8 ns (12 cm) of it.</p>
+<p style="margin:0 0 6px"><b>Range from a measured FWHM-centre delay t:</b> d = (t − %%IC%% ns) / slope. Back on the calibration runs:</p><ul style="margin:0 0 6px">%%RR%%</ul>
+<p style="margin:0">The slope is %%PCT%%% steeper than 2/c (it would imply c = %%C%% × 10<sup>8</sup> m/s), so part of it is the system, not the light. Inside 0.6–9.5 m that doesn't matter. Past about 10 m the fitted slope is an extrapolation: if the true slope is 6.67 ns/m, a 50 m target would read about 4 m short.</p></div>
+<h2>Results</h2>
+<div class="scroll"><table><thead><tr><th>Run</th><th>Distance (m)</th><th>Aperture</th><th>Echo peak (V)</th><th>50% rise (ns)</th><th>FWHM centre (ns)</th><th>FWHM (ns)</th></tr></thead><tbody>%%ROWS%%</tbody></table></div>
+<p class="cap">Delays are from the laser's 50% edge, mean ± standard error of ten captures. Three points and one degree of freedom: the slope uncertainty is a rough estimate.</p>
+</main><div id="tip" role="status"></div>
+<script>
+const tip=document.getElementById('tip');
+function show(e,g){tip.textContent=g.dataset.tip;tip.style.opacity=1;const r=g.getBoundingClientRect();tip.style.left=Math.min(innerWidth-310,r.right+8)+'px';tip.style.top=(r.top-6)+'px'}
+document.querySelectorAll('.pt').forEach(g=>{g.addEventListener('mouseenter',e=>show(e,g));g.addEventListener('focus',e=>show(e,g));g.addEventListener('mouseleave',()=>tip.style.opacity=0);g.addEventListener('blur',()=>tip.style.opacity=0)});
+</script></body></html>

@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Time-Interval Gate Schematic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: clinical lab drawing, calm, exact.
+   IDEA: an engineering schematic sheet with a title block.
+   PICTURE: the full circuit, then its timing diagram.
+   COLOUR and TYPE: white paper, black ink, one blue for the output gate net; IBM Plex Sans and Mono.
+   LAYOUT: title, schematic across the page, timing below, then how it works, parts and notes in columns. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101316);--ink:light-dark(#15181c,#e4e7ea);--mute:light-dark(#5a6068,#9aa2ab);--rule:light-dark(#d9dde2,#2b3138);--acc:light-dark(#0a5cff,#6f9bff);--paper:light-dark(#fbfcfd,#151a1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.05;margin:0 0 12px;text-wrap:balance;font-weight:700}
+h2{font-size:22px;margin:0 0 10px;line-height:1.2}
+.lede{max-width:68ch;margin:0;color:var(--mute)}
+figure{margin:0}
+.sheet{background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:8px}
+.scroll{overflow-x:auto}
+.sheet svg{display:block;width:100%;min-width:760px;height:auto}
+figcaption{font-size:14px;color:var(--mute);margin-top:8px;max-width:80ch}
+svg text{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;fill:currentColor;stroke:none}
+svg .w{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+svg .a{stroke:var(--acc);stroke-width:2.4}
+svg .at{fill:var(--acc);font-weight:600}
+svg .d{fill:currentColor;stroke:none}
+svg .g{fill:none;stroke:var(--mute);stroke-width:1;stroke-dasharray:4 4}
+svg .b{font-weight:600}
+svg .m{fill:var(--mute)}
+svg .p{font-size:10px;fill:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(20px,3vw,40px)}
+ol,ul{padding-left:1.2em;margin:0}li{margin:0 0 8px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px}
+td:first-child{font-family:"IBM Plex Mono",monospace;white-space:nowrap}
+.eq{font-family:"IBM Plex Mono",monospace;font-size:15px;background:var(--paper);border:1px solid var(--rule);border-radius:4px;padding:8px 10px;margin:8px 0;overflow-x:auto}
+.ov{text-decoration:overline}
+.warn{border-left:3px solid var(--acc);padding:4px 0 4px 14px;margin:0 0 16px;max-width:80ch}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.toc a{color:var(--ink);text-decoration:none;border:1px solid var(--rule);border-radius:6px;padding:8px 12px;font-size:15px;min-height:44px;display:inline-flex;align-items:center}.toc a:hover,.toc a:focus-visible{border-color:var(--acc);outline:none}
+html{scroll-padding-top:16px}
+.chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:18px}
+.chip{border:1px solid var(--rule);border-radius:8px;padding:14px;background:var(--paper)}
+.chip h3{margin:0 0 2px;font-size:17px}.chip .sub{margin:0 0 12px;color:var(--mute);font-size:14px}
+.pins{display:grid;grid-template-columns:minmax(0,1fr) 92px minmax(0,1fr);align-items:stretch}
+.pins .l,.pins .r{font-size:13.5px;line-height:1.3;padding:5px 8px;display:flex;align-items:center;border-bottom:1px dashed var(--rule)}
+.pins .l{justify-content:flex-end;text-align:right}
+.pins .body{background:light-dark(#23282d,#0b0d0f);color:#eef0f2;display:flex;justify-content:space-between;align-items:center;padding:0 8px;font:600 13px "IBM Plex Mono",monospace;position:relative}
+.pins .body.top{border-radius:6px 6px 0 0}.pins .body.bot{border-radius:0 0 6px 6px}
+.pins .body.top::before{content:"";position:absolute;left:50%;top:0;width:22px;height:11px;margin-left:-11px;border-radius:0 0 11px 11px;background:var(--paper)}
+.k{display:inline-block;width:9px;height:9px;border-radius:50%;margin:0 6px;flex:none}
+.k.p5{background:#d6336c}.k.n5{background:#7048e8}.k.g{background:var(--mute)}.k.s{background:var(--acc)}.k.o{background:transparent;border:1.5px solid var(--mute)}
+.nc{color:var(--mute)}
+.keyrow{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);margin:0 0 14px}.keyrow span{display:inline-flex;align-items:center}
+.nets td:first-child{white-space:normal}
+.nets input{width:20px;height:20px;margin:0;accent-color:var(--acc)}
+.nets label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.nets tr.done td{color:var(--mute);text-decoration:line-through}
+.bar2{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 10px}
+button.btn{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:6px;background:var(--paper);color:var(--ink);cursor:pointer}
+button.btn:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.steps li{margin-bottom:14px}.expect{display:block;color:var(--mute);font-size:14.5px;margin-top:4px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+
+<header class="band" style="padding-bottom:16px"><div class="wrap">
+<h1>Start sets the flip-flop, stop clears it: Q is high for exactly Δt</h1>
+<p class="lede">Two LM311P comparators turn the START and STOP pulses into 5 V logic edges. An SN74LS74AN D flip-flop with D tied high is clocked by START and cleared by STOP through an SN74LS04N, so its Q output is a digital gate whose width is the time between the two pulses. Powered from two bench channels, +5 V and −5 V. Part numbers match board 3 on the Lidar Perfboards page.</p>
+<nav class="toc" aria-label="Sections"><a href="#schematic">Schematic</a><a href="#timing">Timing</a><a href="#breadboard">Breadboard build</a><a href="#wiring">Wiring checklist</a><a href="#steps">Build and test</a><a href="#parts">Parts</a></nav>
+</div></header>
+
+<section class="band" id="schematic" style="padding-top:8px"><div class="wrap">
+<p class="warn"><b>The LM311 is slow.</b> It takes about 100–200 ns to respond, and that delay shifts with how far each pulse goes past its threshold. It may not fire at all on pulses much shorter than about 50–100 ns. Read the “Watch for” section before trusting a range number.</p>
+<figure>
+<div class="sheet scroll">
+<svg viewBox="0 0 930 640" role="img" aria-label="Schematic: START input through LM311 U1 with pull-up clocks SN74LS74AN flip-flop U3; STOP input through coupling capacitor Cc, LM311 U2 and SN74LS04N inverter U4 drives U3's active-low clear; Q is the gate output.">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker>
+</defs>
+<rect x="8" y="8" width="914" height="624" class="w" stroke-width="1"/>
+
+<!-- ===== Channel A: START ===== -->
+<g>
+<circle cx="50" cy="140" r="9" class="w"/><circle cx="50" cy="140" r="2.5" class="d"/>
+<text x="50" y="122" text-anchor="middle" class="b">J1 START</text>
+<path class="w" d="M59 140H260"/>
+<circle cx="110" cy="140" r="3.2" class="d"/>
+<path class="w" d="M110 140V160l8 3.3l-16 6.7l16 6.7l-16 6.7l16 6.7l-16 6.7l8 3.3V215M100 215h20M104 219h12M108 223h4"/>
+<text x="124" y="178">R1</text><text x="124" y="193">49.9 Ω</text>
+<path class="w" d="M260 105V235L370 170Z"/>
+<text x="268" y="145">+</text><text x="268" y="205">−</text>
+<text x="250" y="134" class="p">2</text><text x="250" y="194" class="p">3</text><text x="376" y="162" class="p">7</text>
+<text x="290" y="174" class="b">U1</text>
+<path class="w" d="M315 202V222M305 222h20M309 226h12M313 230h4"/>
+<text x="321" y="216" class="p">1</text>
+<text x="330" y="256" text-anchor="middle">LM311P</text>
+<text x="330" y="270" text-anchor="middle" class="p">8: +5 V  4: −5 V</text>
+<path class="w" d="M260 200H220V250"/>
+<circle cx="220" cy="250" r="3.2" class="d"/>
+<path class="w" d="M150 232V250H160l3.3 -8l6.7 16l6.7 -16l6.7 16l6.7 -16l6.7 16l3.3 -8H220M142 232h16"/>
+<text x="150" y="224" text-anchor="middle">+5 V</text>
+<text x="180" y="276" text-anchor="middle">R2 470k</text>
+<path class="w" d="M220 250V265l8 3.3l-16 6.7l16 6.7l-16 6.7l16 6.7l-16 6.7l8 3.3V320M210 320h20M214 324h12M218 328h4"/>
+<path class="w" d="M200 305L240 265" marker-end="url(#ar)"/>
+<text x="205" y="339" text-anchor="end">RV1 100k</text><path class="w" d="M220 250H260V274M250 274h20M250 281h20M260 281V300M250 300h20M254 304h12M258 308h4"/><text x="274" y="294">C1 100n</text>
+<path class="w" d="M370 170H560"/>
+<circle cx="400" cy="170" r="3.2" class="d"/>
+<path class="w" d="M400 170V80H340l-3.3 -8l-6.7 16l-6.7 -16l-6.7 16l-6.7 -16l-6.7 16l-3.3 -8H235V140"/>
+<circle cx="235" cy="140" r="3.2" class="d"/>
+<text x="320" y="64" text-anchor="middle">Rh1 10k</text>
+<path class="w" d="M432 96h16M440 96V110l8 3.3l-16 6.7l16 6.7l-16 6.7l16 6.7l-16 6.7l8 3.3V170"/>
+<circle cx="440" cy="170" r="3.2" class="d"/>
+<text x="440" y="88" text-anchor="middle">+5 V</text>
+<text x="454" y="134">Rp1 1k</text>
+<text x="510" y="162" text-anchor="middle" class="m">START_D</text>
+</g>
+
+<!-- ===== Channel B: STOP (shifted 280) ===== -->
+<g transform="translate(0,280)">
+<circle cx="50" cy="140" r="9" class="w"/><circle cx="50" cy="140" r="2.5" class="d"/>
+<text x="50" y="110" text-anchor="middle" class="b">J2 STOP</text>
+<path class="w" d="M59 140H77M85 140H260M77 128V152M85 128V152"/>
+<text x="81" y="122" text-anchor="middle">Cc 100n</text>
+<circle cx="110" cy="140" r="3.2" class="d"/>
+<path class="w" d="M110 140V160l8 3.3l-16 6.7l16 6.7l-16 6.7l16 6.7l-16 6.7l8 3.3V215M100 215h20M104 219h12M108 223h4"/>
+<text x="124" y="178">R4</text><text x="124" y="193">49.9 Ω</text>
+<path class="w" d="M260 105V235L370 170Z"/>
+<text x="268" y="145">+</text><text x="268" y="205">−</text>
+<text x="250" y="134" class="p">2</text><text x="250" y="194" class="p">3</text><text x="376" y="162" class="p">7</text>
+<text x="290" y="174" class="b">U2</text>
+<path class="w" d="M315 202V222M305 222h20M309 226h12M313 230h4"/>
+<text x="321" y="216" class="p">1</text>
+<text x="330" y="256" text-anchor="middle">LM311P</text>
+<text x="330" y="270" text-anchor="middle" class="p">8: +5 V  4: −5 V</text>
+<path class="w" d="M260 200H220V250"/>
+<circle cx="220" cy="250" r="3.2" class="d"/>
+<path class="w" d="M150 232V250H160l3.3 -8l6.7 16l6.7 -16l6.7 16l6.7 -16l6.7 16l3.3 -8H220M142 232h16"/>
+<text x="150" y="224" text-anchor="middle">+5 V</text>
+<text x="180" y="276" text-anchor="middle">R5 470k</text>
+<path class="w" d="M220 250V265l8 3.3l-16 6.7l16 6.7l-16 6.7l16 6.7l-16 6.7l8 3.3V320M210 320h20M214 324h12M218 328h4"/>
+<path class="w" d="M200 305L240 265" marker-end="url(#ar)"/>
+<text x="205" y="339" text-anchor="end">RV2 100k</text><path class="w" d="M220 250H260V274M250 274h20M250 281h20M260 281V300M250 300h20M254 304h12M258 308h4"/><text x="274" y="294">C2 100n</text>
+<path class="w" d="M370 170H480"/>
+<circle cx="400" cy="170" r="3.2" class="d"/>
+<path class="w" d="M400 170V80H340l-3.3 -8l-6.7 16l-6.7 -16l-6.7 16l-6.7 -16l-6.7 16l-3.3 -8H235V140"/>
+<circle cx="235" cy="140" r="3.2" class="d"/>
+<text x="320" y="64" text-anchor="middle">Rh2 10k</text>
+<path class="w" d="M432 96h16M440 96V110l8 3.3l-16 6.7l16 6.7l-16 6.7l16 6.7l-16 6.7l8 3.3V170"/>
+<circle cx="440" cy="170" r="3.2" class="d"/>
+<text x="440" y="88" text-anchor="middle">+5 V</text>
+<text x="454" y="134">Rp2 1k</text>
+<text x="420" y="196" text-anchor="middle" class="m">STOP_D</text>
+<path class="w" d="M480 148V192L518 170Z"/>
+<circle cx="523" cy="170" r="5" class="w"/>
+<text x="472" y="162" class="p" text-anchor="end">1</text><text x="534" y="162" class="p">2</text>
+<text x="500" y="214" text-anchor="middle" class="b">U4</text>
+<text x="500" y="230" text-anchor="middle">SN74LS04N</text>
+<path class="w" d="M528 170H635V30"/>
+<text x="585" y="162" text-anchor="middle" class="m">CLR_N</text>
+</g>
+
+<!-- ===== Flip-flop U3 ===== -->
+<rect x="560" y="110" width="150" height="190" class="w"/>
+<path class="w" d="M520 122V140H560M512 122h16"/>
+<text x="520" y="114" text-anchor="middle">+5 V</text>
+<path class="w" d="M560 162L571 170L560 178"/>
+<text x="570" y="144">D</text><text x="552" y="134" class="p" text-anchor="end">2</text>
+<text x="576" y="174">CLK</text><text x="552" y="164" class="p" text-anchor="end">3</text>
+<circle cx="635" cy="105" r="5" class="w"/>
+<path class="w" d="M635 100V84M627 84h16"/>
+<text x="635" y="76" text-anchor="middle">+5 V</text><text x="643" y="96" class="p">4</text>
+<text x="635" y="130" text-anchor="middle"><tspan class="ov">PRE</tspan></text>
+<text x="635" y="292" text-anchor="middle"><tspan class="ov">CLR</tspan></text>
+<circle cx="635" cy="305" r="5" class="w"/><text x="643" y="322" class="p">1</text>
+<text x="635" y="202" text-anchor="middle" class="b">U3</text>
+<text x="635" y="219" text-anchor="middle">SN74LS74AN</text>
+<text x="700" y="174" text-anchor="end">Q</text><text x="716" y="162" class="p">5</text>
+<text x="700" y="274" text-anchor="end"><tspan class="ov">Q</tspan></text><text x="716" y="262" class="p">6</text>
+<path class="w" d="M710 270H730M725 265l10 10M735 265l-10 10"/>
+<text x="742" y="274" class="m">NC</text>
+
+<!-- Output -->
+<path class="w a" d="M710 170H760l3.3 -8l6.7 16l6.7 -16l6.7 16l6.7 -16l6.7 16l3.3 -8H850"/>
+<text x="780" y="152" text-anchor="middle">R7 33 Ω</text>
+<circle cx="859" cy="170" r="9" class="w a"/><circle cx="859" cy="170" r="2.5" style="fill:var(--acc)"/>
+<text x="859" y="198" text-anchor="middle" class="b">J3</text>
+<text x="859" y="214" text-anchor="middle" class="at">GATE OUT</text>
+<text x="859" y="230" text-anchor="middle" class="at">width = Δt</text>
+<text x="859" y="246" text-anchor="middle" class="p">to 1 MΩ input</text>
+
+<!-- Title block -->
+<path class="w" stroke-width="1" d="M690 540H922M690 540V632M690 572H922M690 602H922M830 602V632"/>
+<text x="700" y="561" class="b">Lidar time-interval gate</text>
+<text x="700" y="592">Bench +5 V and −5 V, one ground</text>
+<text x="700" y="622">Sheet 1 of 1</text>
+<text x="840" y="622">Rev F</text>
+</svg>
+</div>
+<figcaption>Schematic. Small grey numbers are DIP pin numbers. Not drawn: power and tie-offs, which the chip cards below list pin by pin. On each LM311, pin 1 goes to ground, pin 8 to +5 V and pin 4 to −5 V; pins 5 and 6 stay open. U3 and U4 get +5 V on pin 14 and ground on pin 7. U3's unused flip-flop inputs (pins 10–13) go straight to +5 V; U4's five spare inputs (pins 3, 5, 9, 11, 13) go to ground. Each chip gets a 100 nF bypass capacitor at its supply pins (Cb1–Cb4 on +5 V, Cn1 and Cn2 on −5 V), plus C5v, 10 µF across the +5 V rail. Cc blocks the receiver output's 2.6 V DC level.</figcaption>
+</figure>
+</div></section>
+
+<section class="band" id="timing" style="padding-top:0"><div class="wrap">
+<h2>Timing</h2>
+<figure>
+<div class="sheet scroll">
+<svg viewBox="0 0 930 362" role="img" aria-label="Timing diagram: each LM311 fires roughly 100 to 200 ns after its input crosses threshold; Q is high from U1's edge to U2's edge, so Δt is preserved only if both delays match.">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--acc)"/></marker></defs>
+<path class="g" d="M250 30V150M692 80V200"/>
+<path class="g" d="M334 120V312M778 170V312"/>
+<text x="20" y="44">START in</text>
+<path class="g" d="M170 38H910"/><text x="910" y="32" text-anchor="end" class="m">VTH_A</text>
+<path class="w" d="M170 50H232C246 50 250 18 262 18C274 18 280 50 300 50H910"/>
+<text x="20" y="94">STOP in</text>
+<path class="g" d="M170 90H910"/><text x="910" y="84" text-anchor="end" class="m">VTH_B</text>
+<path class="w" d="M170 100H676C688 100 692 80 702 80C712 80 718 100 738 100H910"/>
+<text x="20" y="144">U1 (START_D)</text>
+<path class="w" d="M170 150H330V125H370V150H910"/>
+<text x="290" y="168" text-anchor="middle" class="p">t_pd ≈ 100–200 ns</text>
+<text x="20" y="194">U2 (STOP_D)</text>
+<path class="w" d="M170 200H772V175H812V200H910"/>
+<text x="732" y="218" text-anchor="middle" class="p">t_pd ≈ 100–200 ns</text>
+<text x="20" y="244">U4 (CLR_N)</text>
+<path class="w" d="M170 225H776V250H816V225H910"/>
+<text x="20" y="294" class="at">Q = gate</text>
+<path class="w a" d="M170 300H334V275H778V300H910"/>
+<path class="w a" stroke-width="1.6" d="M338 330H774" marker-start="url(#ab)" marker-end="url(#ab)"/>
+<text x="556" y="352" text-anchor="middle" class="at">Δt (667 ns for a wall at 100 m)</text>
+</svg>
+</div>
+<figcaption>Each LM311 fires well after its input crosses threshold. The gate still equals Δt as long as both channels have the same delay. Any mismatch between the delays shows up directly as range error.</figcaption>
+</figure>
+</div></section>
+
+<section class="band" id="breadboard" style="padding-top:0"><div class="wrap">
+<h2>Build it on a breadboard</h2>
+<p style="max-width:72ch;margin:0 0 12px">Put the four chips across the centre gap, left to right in signal order: U1 (START), U3, U4, U2 (STOP), with every notch pointing the same way. Use the rails like the perfboard: top + rail +5 V, both − rails ground, bottom + rail −5 V. Check that each rail runs the full length, because many breadboards split their rails in the middle.</p>
+<div class="grid" style="margin:0 0 20px">
+<div><h3 style="margin:0 0 6px">Bench supply</h3>
+<table class="stack"><thead><tr><th>Channel</th><th>Setting</th><th>To</th></tr></thead><tbody>
+<tr><td>+5 V</td><td>5.0 V, limit 100 mA (a fixed 5 V output is fine)</td><td>top + rail; its − to ground</td></tr>
+<tr><td>−5 V</td><td>a second channel at 5.0 V, limit 30 mA, with its <b>+</b> terminal to ground</td><td>its − terminal to the bottom + rail</td></tr>
+<tr><td>Ground</td><td>join the − (ground) side of every channel you use</td><td>both − rails</td></tr>
+</tbody></table></div>
+<div><h3 style="margin:0 0 6px">Breadboard habits that matter here</h3>
+<ul>
+<li>Bypass capacitors go straight from the chip's supply pin to the rail beside it, with legs as short as you can make them.</li>
+<li>Keep R1, R4, Cc and the hysteresis resistors Rh1 and Rh2 right at the LM311 pins. The comparators oscillate easily on a breadboard.</li>
+<li>Bring each coax in on a short BNC-to-clip lead, with its shield clipped to the ground rail beside that chip.</li>
+<li>If an LM311 output buzzes on the scope with no input, shorten its leads first, then try a wire between its pins 5 and 6.</li>
+</ul></div>
+</div>
+<h3 style="margin:0 0 6px">Every pin, chip by chip</h3>
+<p class="sub" style="margin:0 0 8px;color:var(--mute)">Each chip is seen from above with its notch at the top, as in its datasheet: pin 1 top left, counting down the left side and back up the right.</p>
+<div class="keyrow"><span><i class="k p5"></i>+5 V</span><span><i class="k n5"></i>−5 V</span><span><i class="k g"></i>ground</span><span><i class="k s"></i>signal</span><span><i class="k o"></i>leave empty</span></div>
+<div class="chips" id="chips"></div>
+</div></section>
+
+<section class="band" id="wiring" style="padding-top:0"><div class="wrap">
+<h2>Wiring checklist</h2>
+<p style="max-width:72ch;margin:0 0 10px">Every connection in the circuit, grouped by the wire it shares. Tick a row once every item in it is in place; the ticks stay in this browser.</p>
+<div class="bar2"><button type="button" class="btn" id="clr">Clear all ticks</button><span id="cnt" class="nc"></span></div>
+<table class="nets stack"><thead><tr><th>Net</th><th>Everything on it</th></tr></thead><tbody id="nets"></tbody></table>
+</div></section>
+
+<section class="band" id="steps" style="padding-top:0"><div class="wrap">
+<h2>Build and test in this order</h2>
+<ol class="steps" style="max-width:80ch">
+<li><b>Rails only.</b> Connect the bench supply as above and put C5v (10 µF) across +5 V and ground, + leg on +5 V.
+<span class="expect">Top + rail 5.0 V, bottom + rail −5.0 V, both − rails 0 V. Almost no current.</span></li>
+<li><b>Chips, power and bypass.</b> Insert U1, U3, U4, U2. Wire every power pin: LM311 pin 8 to +5 V, pin 4 to −5 V, pin 1 to ground; 74LS pin 14 to +5 V, pin 7 to ground. Add Cb1–Cb4 and Cn1, Cn2 at the pins.
+<span class="expect">About 25 mA from +5 V, about 8 mA from −5 V. Nothing gets warm.</span></li>
+<li><b>Tie-offs.</b> U3 pins 2, 4, 10, 11, 12, 13 to +5 V. U4 pins 3, 5, 9, 11, 13 to ground.
+<span class="expect">U3 pin 5 (Q) low. U4 pin 1 floats high until U2 is wired, so U4 pin 2 reads low for now.</span></li>
+<li><b>START comparator.</b> R1, Rh1, Rp1, R2, RV1, C1, and the wire from U1 pin 7 to U3 pin 3. Turn RV1 with the meter on U1 pin 3 until it reads about 0.6 V.
+<span class="expect">RV1 covers 0–877 mV. U1 pin 7 low, about 0.2 V, with nothing connected to J1.</span></li>
+<li><b>STOP comparator.</b> Cc, R4, Rh2, Rp2, R5, RV2, C2, U2 pin 7 to U4 pin 1, and U4 pin 2 to U3 pin 1. Set U2 pin 3 to about 100 mV.
+<span class="expect">U2 pin 7 low, U4 pin 2 high (about 3.5 V), Q still low. About 35 mA from +5 V.</span></li>
+<li><b>Output.</b> R7 from U3 pin 5 to the gate coax; scope input at 1 MΩ.
+<span class="expect">Gate output 0 V.</span></li>
+<li><b>Bench test.</b> Two function-generator outputs, about 1 V and 100 ns wide: one into START, the other into STOP, delayed by 500 ns.
+<span class="expect">A gate about 500 ns wide plus the fixed offset. START alone sets Q and leaves it high; STOP alone does nothing. Then hook up the transmitter's R<sub>sense</sub> (START) and the receiver output (STOP): 667 ns from the 100 m wall.</span></li>
+<li><b>Calibrate.</b> Split one generator pulse into both inputs with a tee and read the gate width: that is the zero offset. Repeat at a few amplitudes to see the delay walk.
+<span class="expect">A few tens of ns; subtract it from every reading.</span></li>
+</ol>
+</div></section>
+
+<section class="band" id="parts" style="padding-top:0"><div class="wrap grid">
+<div>
+<h2>How it works</h2>
+<ol>
+<li>U1's open-collector output turns off when START crosses VTH_A, and Rp1 pulls START_D up to 5 V. That rising edge clocks U3, and because D is tied high, Q goes high.</li>
+<li>STOP_D goes high when STOP crosses VTH_B. U4 inverts it, and the low on <span class="ov">CLR</span> forces Q low.</li>
+<li>Q stays high from U1's edge to U2's edge.</li>
+<li>U3 responds only to the START <em>edge</em>, so a wide START pulse can't hold the gate open.</li>
+</ol>
+<h2 style="margin-top:24px">Setting it up</h2>
+<p style="margin:0">Threshold from each divider:</p>
+<div class="eq">VTH = 5 V · RV / (470 kΩ + RV) → 0 to 877 mV</div>
+<p style="margin:0">Set VTH_A to about half the START amplitude. Set VTH_B to 3–5× the noise RMS on the STOP line, but drive the STOP comparator as far past threshold as you can. Put 100 nF from each threshold node (pin 3) to ground: with 470 kΩ dividers that node is high impedance, so the capacitor is required. Set each threshold by measuring pin 3 with a multimeter. That reading includes the few-mV shift from the LM311 input bias current.</p>
+<div class="eq">ΔV_hyst ≈ 5 V · 25 Ω / 10 kΩ ≈ 12 mV</div>
+<p style="margin:0">The LM311 has no built-in hysteresis, so Rh1 and Rh2 matter: without them it oscillates on slow edges. If a low-impedance amplifier drives an input directly, add about 100 Ω in series with that input so the feedback has something to work against.</p>
+<p style="margin:12px 0 0">Cc (100 nF) couples STOP in. The receiver output sits at about 2.6 V DC, above every threshold setting, so without Cc the STOP comparator would never switch back off. With R4 it passes pulses of 100 ns and up with no visible droop (time constant 5 µs).</p>
+<p style="margin:12px 0 0">The −5 V rail is there because the LM311's inputs must stay about 0.5 V above pin 4. On a single 5 V supply, thresholds near 0 V would be outside its input range.</p>
+</div>
+<div>
+<h2>Parts</h2>
+<table class="stack">
+<thead><tr><th>Ref</th><th>Part</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>U1, U2</td><td>LM311P (DIP-8)</td><td>Open-collector comparator, ±5 V supply</td></tr>
+<tr><td>U3</td><td>SN74LS74AN (DIP-14)</td><td>Dual D flip-flop, one half used. Needs a 4.75–5.25 V supply.</td></tr>
+<tr><td>U4</td><td>SN74LS04N (DIP-14)</td><td>Inverter so STOP high drives <span class="ov">CLR</span> low; one of six used</td></tr>
+<tr><td>R1, R4</td><td>49.9 Ω 1%</td><td>Coax termination</td></tr>
+<tr><td>R2, R5</td><td>470 kΩ</td><td>Top of the threshold divider</td></tr>
+<tr><td>RV1, RV2</td><td>100 kΩ trimmer (64W)</td><td>Threshold adjust, wired as a variable resistor</td></tr><tr><td>C1, C2</td><td>100 nF</td><td>Required: holds each threshold node (pin 3) steady</td></tr>
+<tr><td>Rh1, Rh2</td><td>10 kΩ</td><td>Hysteresis feedback</td></tr>
+<tr><td>Rp1, Rp2</td><td>1 kΩ</td><td>Open-collector pull-ups. Use 470 Ω for faster rising edges.</td></tr>
+<tr><td>Cc</td><td>100 nF</td><td>STOP coupling capacitor</td></tr>
+<tr><td>R7</td><td>33 Ω</td><td>Series back-termination. Set the scope input to 1 MΩ, not 50 Ω.</td></tr>
+<tr><td>J1–J3</td><td>BNC</td><td>Inputs and gate output</td></tr>
+<tr><td>Cb1–Cb4</td><td>100 nF ×4</td><td>+5 V bypass, one per chip, at the pins</td></tr>
+<tr><td>Cn1, Cn2</td><td>100 nF ×2</td><td>−5 V bypass at each LM311 pin 4</td></tr>
+<tr><td>C5v</td><td>10 µF electrolytic</td><td>+5 V rail reservoir</td></tr>
+</tbody></table>
+</div>
+<div>
+<h2>Watch for</h2>
+<ul>
+<li><b>Delay mismatch is range error.</b> At 15 cm/ns, a 20 ns difference between the two channels is 3 m. The LM311's delay grows as the overdrive (how far the input goes past threshold) shrinks, so a weak return comes out late.</li>
+<li><b>Short pulses.</b> A pulse much shorter than about 50–100 ns, or one only a few mV past threshold, may never switch an LM311. Look at START_D and STOP_D on the scope first.</li>
+<li><b>Calibrate.</b> Feed one pulse into both inputs with a tee and record the gate width as your zero. Repeat at a few amplitudes to measure the walk.</li>
+<li><b>Oscillation.</b> Use the hysteresis resistors, short leads, solid ground, and bypass capacitors at the pins. If it still oscillates, short pins 5 and 6 together.</li>
+<li><b>No return.</b> If STOP never comes, Q stays high. Fix this with a 2 µs RC timeout on <span class="ov">CLR</span>, or by clearing U3 from the laser trigger before each shot.</li>
+<li><b>Faster parts.</b> If the walk is too large, an LT1016 (about 10 ns) can replace each LM311. Its pinout differs, so this would mean rewiring those two chips.</li>
+</ul>
+</div>
+</div></section>
+<script>{
+const P5='p5',N5='n5',G='g',S='s',O='o';
+const chips=[
+ {id:'U1',name:'U1 · LM311P',sub:'START comparator',pins:[
+  [G,'ground'],[S,'J1 START centre · R1 49.9 Ω to ground · Rh1 10 kΩ to pin 7'],[S,'threshold: R2 470 kΩ to +5 V · RV1 to ground · C1 100 nF to ground'],[N5,'−5 V · Cn1 100 nF to ground'],
+  [O,'empty'],[O,'empty'],[S,'Rp1 1 kΩ to +5 V · Rh1 to pin 2 · to U3 pin 3'],[P5,'+5 V · Cb1 100 nF to ground']]},
+ {id:'U3',name:'U3 · SN74LS74AN',sub:'gate flip-flop (first half used)',pins:[
+  [S,'U4 pin 2 (CLR)'],[P5,'+5 V (D)'],[S,'U1 pin 7 (CLK)'],[P5,'+5 V (PRE)'],[S,'Q: R7 33 Ω to J3 gate out'],[O,'empty (Q̄)'],[G,'ground'],
+  [O,'empty'],[O,'empty'],[P5,'+5 V'],[P5,'+5 V'],[P5,'+5 V'],[P5,'+5 V'],[P5,'+5 V · Cb3 100 nF to ground']]},
+ {id:'U4',name:'U4 · SN74LS04N',sub:'inverter (first of six used)',pins:[
+  [S,'U2 pin 7 (STOP_D)'],[S,'U3 pin 1 (CLR)'],[G,'ground (spare input)'],[O,'empty'],[G,'ground (spare input)'],[O,'empty'],[G,'ground'],
+  [O,'empty'],[G,'ground (spare input)'],[O,'empty'],[G,'ground (spare input)'],[O,'empty'],[G,'ground (spare input)'],[P5,'+5 V · Cb4 100 nF to ground']]},
+ {id:'U2',name:'U2 · LM311P',sub:'STOP comparator',pins:[
+  [G,'ground'],[S,'Cc 100 nF from J2 STOP centre · R4 49.9 Ω to ground · Rh2 10 kΩ to pin 7'],[S,'threshold: R5 470 kΩ to +5 V · RV2 to ground · C2 100 nF to ground'],[N5,'−5 V · Cn2 100 nF to ground'],
+  [O,'empty'],[O,'empty'],[S,'Rp2 1 kΩ to +5 V · Rh2 to pin 2 · to U4 pin 1'],[P5,'+5 V · Cb2 100 nF to ground']]}
+];
+const esc=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lab=(k,t)=>`<span class="${k===O?'nc':''}">${esc(t)}</span>`;
+document.getElementById('chips').innerHTML=chips.map(c=>{
+ const n=c.pins.length,h=n/2;let rows='';
+ for(let i=0;i<h;i++){const a=c.pins[i],b=c.pins[n-1-i];
+  rows+=`<div class="l">${lab(a[0],a[1])}<i class="k ${a[0]}"></i></div><div class="body${i===0?' top':''}${i===h-1?' bot':''}"><span>${i+1}</span><span>${n-i}</span></div><div class="r"><i class="k ${b[0]}"></i>${lab(b[0],b[1])}</div>`;}
+ return `<article class="chip"><h3>${esc(c.name)}</h3><p class="sub">${esc(c.sub)}</p><div class="pins">${rows}</div></article>`;}).join('');
+const nets=[
+ ['+5 V','bench +5 V · top + rail · U1 pin 8 · U2 pin 8 · U3 pins 2, 4, 10, 11, 12, 13, 14 · U4 pin 14 · R2 · R5 · Rp1 · Rp2 · Cb1–Cb4 · C5v +'],
+ ['−5 V','bench −5 V · bottom + rail · U1 pin 4 · U2 pin 4 · Cn1 · Cn2'],
+ ['Ground','all bench grounds · both − rails · U1 pin 1 · U2 pin 1 · U3 pin 7 · U4 pins 3, 5, 7, 9, 11, 13 · R1 · R4 · RV1 and RV2 (wiper and one end) · C1 · C2 · Cn1 · Cn2 · Cb1–Cb4 · C5v − · all three coax shields'],
+ ['START in','J1 centre · U1 pin 2 · R1 · Rh1'],
+ ['START threshold','U1 pin 3 · R2 · RV1 (other end) · C1'],
+ ['START_D','U1 pin 7 · Rp1 · Rh1 · U3 pin 3'],
+ ['STOP coax','J2 centre · Cc'],
+ ['STOP in','Cc (other leg) · U2 pin 2 · R4 · Rh2'],
+ ['STOP threshold','U2 pin 3 · R5 · RV2 (other end) · C2'],
+ ['STOP_D','U2 pin 7 · Rp2 · Rh2 · U4 pin 1'],
+ ['CLR','U4 pin 2 · U3 pin 1'],
+ ['Q','U3 pin 5 · R7'],
+ ['Gate out','R7 (other leg) · J3 centre']
+];
+const KEY='gate-breadboard-ticks';let done={};
+try{done=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){done={}}
+const tb=document.getElementById('nets'),cnt=document.getElementById('cnt');
+function render(){
+ tb.innerHTML=nets.map((r,i)=>`<tr class="${done[r[0]]?'done':''}"><td><label><input type="checkbox" data-n="${esc(r[0])}" ${done[r[0]]?'checked':''} id="n${i}"><span>${esc(r[0])}</span></label></td><td>${esc(r[1])}</td></tr>`).join('');
+ const k=nets.filter(r=>done[r[0]]).length;cnt.textContent=`${k} of ${nets.length} wired`;
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}}
+tb.addEventListener('change',e=>{const n=e.target.dataset.n;if(!n)return;done[n]=e.target.checked;save();render();document.querySelector(`[data-n="${CSS.escape(n)}"]`)?.focus()});
+document.getElementById('clr').addEventListener('click',()=>{done={};save();render()});
+render();
+}</script>
+</body></html>

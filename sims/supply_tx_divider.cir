@@ -1,0 +1,99 @@
+* transmitter, case divider
+V20 sup 0 DC 20 
+Vi sup w1 0
+Rw w1 w2 0.1
+Lw w2 vin 0.8u
+Rdw w2 vin 10
+Rwg g g1 0.1
+Lwg g1 0 0.8u
+Rdwg g1 0 10
+
+Rtop vin vcc10 320
+Rbot vcc10 g 1k
+C10 vcc10 c10e 10u
+Rc10 c10e g 0.3
+Cbyp vcc10 g 100n
+X1 g t out rst cv t dis vcc10 NE555B
+RA vcc10 dis 1k
+DT dis t 1N4148
+RB dis x 470k
+Rtrim x t 186k
+CT t g 2.2n
+CCV cv g 10n
+Rrst rst g 10k
+Rarm vcc10 rst 0.1
+Rg out gate 10
+Rgs gate g 10k
+Rchg vin ap 2.2k
+Cbank ap g 68n
+Rlim ap a 0.25
+Dlas a k LASER
+Dclmp k a 1N5819
+M1 k gate s IRFZ44N
+Rsense s g 0.1
+Bp1 p_rail 0 V=v(vcc10)-v(g)
+Bp2 p_gate 0 V=v(gate)-v(g)
+Bp3 p_out 0 V=v(out)-v(g)
+Bp4 p_ilas 0 V=(v(s)-v(g))/0.1
+
+.model 1N4148 D(Is=2.52n Rs=.568 N=1.752 Cjo=4p M=.4 tt=20n)
+.model 1N5819 D(Is=31.7u Rs=.051 N=1.373 Cjo=110p M=.35 Eg=.69 Xti=2)
+.model LASER D(Is=1e-12 N=2 Rs=0.2 Cjo=100p BV=5)
+.model BPW34 D(Is=2n Cjo=15p M=0 BV=32)
+.model 2N2222 NPN(IS=1E-14 VAF=100 BF=200 IKF=0.3 XTB=1.5 BR=3 CJC=8E-12 CJE=25E-12
++ TR=100E-9 TF=400E-12 ITF=1 VTF=2 XTF=3 RB=10 RC=.3 RE=.2)
+.model IRFZ44N VDMOS(Rg=1.94 Vto=4 Rd=5.0m Rs=0.0m Rb=6.8m Kp=19 Cgdmax=2.0n Cgdmin=0.08n
++ Cgs=1.4n Cjo=0.9n Is=1.5p tt=63n ksubthres=.1)
+.func sp(x) {0.02*ln(1+exp(x/0.02))}
+
+* NE555: pins gnd trig out rst cv thr dis vcc
+.subckt NE555B gnd trig out rst cv thr dis vcc
+R1 vcc cv 5k
+R2 cv lo 5k
+R3 lo gnd 5k
+Rq vcc gnd 1.5k
+* comparators (analog), latch (XSPICE digital); the trigger overrides the threshold
+Bss ss 0 V = (v(trig) < v(lo)) ? 1 : 0
+Brr rr 0 V = (((v(thr) > v(cv)) && (v(trig) > v(lo))) || (v(rst,gnd) < 0.7)) ? 1 : 0
+Ass [ss rr] [ds dr] adc555
+Alat ds dr en zero zero dq dqb lat555
+Aen en pu555
+Azr zero pd555
+Aq [dq] [qa] dac555
+Bsrc vcc out I = v(qa)*sp(v(vcc,out)-1.4)/6
+Bsnk out gnd I = (1-v(qa))*sp(v(out,gnd))/6
+Bdis dis gnd I = (1-v(qa))*sp(v(dis,gnd))/6
+.model adc555 adc_bridge(in_low=0.4 in_high=0.6)
+.model dac555 dac_bridge(out_low=0 out_high=1 t_rise=10n t_fall=10n)
+.model lat555 d_srlatch(rise_delay=5n fall_delay=5n)
+.model pu555 d_pullup
+.model pd555 d_pulldown
+.ends
+
+* op-amp: pins inp inn vp vn out
+.subckt OPB inp inn vp vn out
+Emid mid vn vol = 'v(vp,vn)/2'
+Bg vn int I = max(min(v(inp,inn), 0.25), -0.25)
+Rint int mid 150k
+Cint int mid 9.9n
+Bout oi vn V = max(min(v(int,vn), v(vp,vn)-0.05), 0.05)
+Ro oi out 20
+.ends
+
+* a 555 astable has no DC solution; hold C_T mid-way while the DC point is found
+.ic v(t)=5
+.options method=gear reltol=1e-3 itl4=50
+.tran 20n 15m 0 100n
+.meas tran rail_avg AVG v(p_rail) from=11m to=15m
+.meas tran rail_min MIN v(p_rail) from=11m to=15m
+.meas tran rail_max MAX v(p_rail) from=11m to=15m
+.meas tran out_pk MAX v(p_out) from=11m to=15m
+.meas tran gate_pk MAX v(p_gate) from=11m to=15m
+.meas tran tper TRIG v(p_out) VAL=3 RISE=11 TARG v(p_out) VAL=3 RISE=12
+.meas tran thigh TRIG v(p_out) VAL=3 RISE=12 TARG v(p_out) VAL=3 FALL=12
+.meas tran ilas_pk MAX v(p_ilas) from=11m to=15m
+.meas tran isup_avg AVG i(Vi) from=11m to=15m
+.meas tran isup_pp PP i(Vi) from=11m to=15m
+.meas tran isup_rms RMS i(Vi) from=11m to=15m
+.meas tran isup_wid TRIG i(Vi) VAL=0.05 RISE=8 TARG i(Vi) VAL=0.05 FALL=8
+.end

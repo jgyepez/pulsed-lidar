@@ -1,0 +1,882 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 888 499" role="img" class="board top" data-board="gate" aria-label="Gate perfboard, single version, top view (component side) with row A at the bottom and column 1 on the left">
+<rect x="86.4" y="12.0" width="792.0" height="475.2" rx="12" class="pcb"/>
+<circle cx="134.4" cy="249.6" r="31.2" class="keepout"/><circle cx="134.4" cy="249.6" r="15.1" class="mount"/>
+<circle cx="830.4" cy="249.6" r="31.2" class="keepout"/><circle cx="830.4" cy="249.6" r="15.1" class="mount"/>
+<rect x="124.8" y="444.6" width="715.2" height="18.0" rx="9" class="strip pos-bg"><title>bottom + rail: −5 V</title></rect>
+<circle cx="134.4" cy="453.6" r="5" class="pad"/>
+<circle cx="158.4" cy="453.6" r="5" class="pad"/>
+<circle cx="182.4" cy="453.6" r="5" class="pad"/>
+<circle cx="206.4" cy="453.6" r="5" class="pad"/>
+<circle cx="230.4" cy="453.6" r="5" class="pad"/>
+<circle cx="254.4" cy="453.6" r="5" class="pad"/>
+<circle cx="278.4" cy="453.6" r="5" class="pad"/>
+<circle cx="302.4" cy="453.6" r="5" class="pad"/>
+<circle cx="326.4" cy="453.6" r="5" class="pad"/>
+<circle cx="350.4" cy="453.6" r="5" class="pad"/>
+<circle cx="374.4" cy="453.6" r="5" class="pad"/>
+<circle cx="398.4" cy="453.6" r="5" class="pad"/>
+<circle cx="422.4" cy="453.6" r="5" class="pad"/>
+<circle cx="446.4" cy="453.6" r="5" class="pad"/>
+<circle cx="470.4" cy="453.6" r="5" class="pad"/>
+<circle cx="494.4" cy="453.6" r="5" class="pad"/>
+<circle cx="518.4" cy="453.6" r="5" class="pad"/>
+<circle cx="542.4" cy="453.6" r="5" class="pad"/>
+<circle cx="566.4" cy="453.6" r="5" class="pad"/>
+<circle cx="590.4" cy="453.6" r="5" class="pad"/>
+<circle cx="614.4" cy="453.6" r="5" class="pad"/>
+<circle cx="638.4" cy="453.6" r="5" class="pad"/>
+<circle cx="662.4" cy="453.6" r="5" class="pad"/>
+<circle cx="686.4" cy="453.6" r="5" class="pad"/>
+<circle cx="710.4" cy="453.6" r="5" class="pad"/>
+<circle cx="734.4" cy="453.6" r="5" class="pad"/>
+<circle cx="758.4" cy="453.6" r="5" class="pad"/>
+<circle cx="782.4" cy="453.6" r="5" class="pad"/>
+<circle cx="806.4" cy="453.6" r="5" class="pad"/>
+<circle cx="830.4" cy="453.6" r="5" class="pad"/>
+<text x="110.4" y="453.6" class="sign pos">+</text><text x="854.4" y="453.6" class="sign pos">+</text>
+<text x="78.0" y="453.6" class="raillab pos" text-anchor="end">−5 V</text>
+<rect x="124.8" y="420.6" width="715.2" height="18.0" rx="9" class="strip neg-bg"><title>bottom − rail: GND</title></rect>
+<circle cx="134.4" cy="429.6" r="5" class="pad"/>
+<circle cx="158.4" cy="429.6" r="5" class="pad"/>
+<circle cx="182.4" cy="429.6" r="5" class="pad"/>
+<circle cx="206.4" cy="429.6" r="5" class="pad"/>
+<circle cx="230.4" cy="429.6" r="5" class="pad"/>
+<circle cx="254.4" cy="429.6" r="5" class="pad"/>
+<circle cx="278.4" cy="429.6" r="5" class="pad"/>
+<circle cx="302.4" cy="429.6" r="5" class="pad"/>
+<circle cx="326.4" cy="429.6" r="5" class="pad"/>
+<circle cx="350.4" cy="429.6" r="5" class="pad"/>
+<circle cx="374.4" cy="429.6" r="5" class="pad"/>
+<circle cx="398.4" cy="429.6" r="5" class="pad"/>
+<circle cx="422.4" cy="429.6" r="5" class="pad"/>
+<circle cx="446.4" cy="429.6" r="5" class="pad"/>
+<circle cx="470.4" cy="429.6" r="5" class="pad"/>
+<circle cx="494.4" cy="429.6" r="5" class="pad"/>
+<circle cx="518.4" cy="429.6" r="5" class="pad"/>
+<circle cx="542.4" cy="429.6" r="5" class="pad"/>
+<circle cx="566.4" cy="429.6" r="5" class="pad"/>
+<circle cx="590.4" cy="429.6" r="5" class="pad"/>
+<circle cx="614.4" cy="429.6" r="5" class="pad"/>
+<circle cx="638.4" cy="429.6" r="5" class="pad"/>
+<circle cx="662.4" cy="429.6" r="5" class="pad"/>
+<circle cx="686.4" cy="429.6" r="5" class="pad"/>
+<circle cx="710.4" cy="429.6" r="5" class="pad"/>
+<circle cx="734.4" cy="429.6" r="5" class="pad"/>
+<circle cx="758.4" cy="429.6" r="5" class="pad"/>
+<circle cx="782.4" cy="429.6" r="5" class="pad"/>
+<circle cx="806.4" cy="429.6" r="5" class="pad"/>
+<circle cx="830.4" cy="429.6" r="5" class="pad"/>
+<text x="110.4" y="429.6" class="sign neg">−</text><text x="854.4" y="429.6" class="sign neg">−</text>
+<text x="78.0" y="429.6" class="raillab neg" text-anchor="end">GND</text>
+<rect x="124.8" y="60.6" width="715.2" height="18.0" rx="9" class="strip pos-bg"><title>top + rail: +5 V</title></rect>
+<circle cx="134.4" cy="69.6" r="5" class="pad"/>
+<circle cx="158.4" cy="69.6" r="5" class="pad"/>
+<circle cx="182.4" cy="69.6" r="5" class="pad"/>
+<circle cx="206.4" cy="69.6" r="5" class="pad"/>
+<circle cx="230.4" cy="69.6" r="5" class="pad"/>
+<circle cx="254.4" cy="69.6" r="5" class="pad"/>
+<circle cx="278.4" cy="69.6" r="5" class="pad"/>
+<circle cx="302.4" cy="69.6" r="5" class="pad"/>
+<circle cx="326.4" cy="69.6" r="5" class="pad"/>
+<circle cx="350.4" cy="69.6" r="5" class="pad"/>
+<circle cx="374.4" cy="69.6" r="5" class="pad"/>
+<circle cx="398.4" cy="69.6" r="5" class="pad"/>
+<circle cx="422.4" cy="69.6" r="5" class="pad"/>
+<circle cx="446.4" cy="69.6" r="5" class="pad"/>
+<circle cx="470.4" cy="69.6" r="5" class="pad"/>
+<circle cx="494.4" cy="69.6" r="5" class="pad"/>
+<circle cx="518.4" cy="69.6" r="5" class="pad"/>
+<circle cx="542.4" cy="69.6" r="5" class="pad"/>
+<circle cx="566.4" cy="69.6" r="5" class="pad"/>
+<circle cx="590.4" cy="69.6" r="5" class="pad"/>
+<circle cx="614.4" cy="69.6" r="5" class="pad"/>
+<circle cx="638.4" cy="69.6" r="5" class="pad"/>
+<circle cx="662.4" cy="69.6" r="5" class="pad"/>
+<circle cx="686.4" cy="69.6" r="5" class="pad"/>
+<circle cx="710.4" cy="69.6" r="5" class="pad"/>
+<circle cx="734.4" cy="69.6" r="5" class="pad"/>
+<circle cx="758.4" cy="69.6" r="5" class="pad"/>
+<circle cx="782.4" cy="69.6" r="5" class="pad"/>
+<circle cx="806.4" cy="69.6" r="5" class="pad"/>
+<circle cx="830.4" cy="69.6" r="5" class="pad"/>
+<text x="110.4" y="69.6" class="sign pos">+</text><text x="854.4" y="69.6" class="sign pos">+</text>
+<text x="78.0" y="69.6" class="raillab pos" text-anchor="end">+5 V</text>
+<rect x="124.8" y="36.6" width="715.2" height="18.0" rx="9" class="strip neg-bg"><title>top − rail: GND</title></rect>
+<circle cx="134.4" cy="45.6" r="5" class="pad"/>
+<circle cx="158.4" cy="45.6" r="5" class="pad"/>
+<circle cx="182.4" cy="45.6" r="5" class="pad"/>
+<circle cx="206.4" cy="45.6" r="5" class="pad"/>
+<circle cx="230.4" cy="45.6" r="5" class="pad"/>
+<circle cx="254.4" cy="45.6" r="5" class="pad"/>
+<circle cx="278.4" cy="45.6" r="5" class="pad"/>
+<circle cx="302.4" cy="45.6" r="5" class="pad"/>
+<circle cx="326.4" cy="45.6" r="5" class="pad"/>
+<circle cx="350.4" cy="45.6" r="5" class="pad"/>
+<circle cx="374.4" cy="45.6" r="5" class="pad"/>
+<circle cx="398.4" cy="45.6" r="5" class="pad"/>
+<circle cx="422.4" cy="45.6" r="5" class="pad"/>
+<circle cx="446.4" cy="45.6" r="5" class="pad"/>
+<circle cx="470.4" cy="45.6" r="5" class="pad"/>
+<circle cx="494.4" cy="45.6" r="5" class="pad"/>
+<circle cx="518.4" cy="45.6" r="5" class="pad"/>
+<circle cx="542.4" cy="45.6" r="5" class="pad"/>
+<circle cx="566.4" cy="45.6" r="5" class="pad"/>
+<circle cx="590.4" cy="45.6" r="5" class="pad"/>
+<circle cx="614.4" cy="45.6" r="5" class="pad"/>
+<circle cx="638.4" cy="45.6" r="5" class="pad"/>
+<circle cx="662.4" cy="45.6" r="5" class="pad"/>
+<circle cx="686.4" cy="45.6" r="5" class="pad"/>
+<circle cx="710.4" cy="45.6" r="5" class="pad"/>
+<circle cx="734.4" cy="45.6" r="5" class="pad"/>
+<circle cx="758.4" cy="45.6" r="5" class="pad"/>
+<circle cx="782.4" cy="45.6" r="5" class="pad"/>
+<circle cx="806.4" cy="45.6" r="5" class="pad"/>
+<circle cx="830.4" cy="45.6" r="5" class="pad"/>
+<text x="110.4" y="45.6" class="sign neg">−</text><text x="854.4" y="45.6" class="sign neg">−</text>
+<text x="78.0" y="45.6" class="raillab neg" text-anchor="end">GND</text>
+<line x1="124.8" x2="840.0" y1="468.5" y2="468.5" class="ink pos"/>
+<line x1="124.8" x2="840.0" y1="414.7" y2="414.7" class="ink neg"/>
+<line x1="124.8" x2="840.0" y1="84.5" y2="84.5" class="ink pos"/>
+<line x1="124.8" x2="840.0" y1="30.7" y2="30.7" class="ink neg"/>
+<rect x="125.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A1–E1: THA</title></rect>
+<circle cx="134.4" cy="381.6" r="5" class="pad"/>
+<circle cx="134.4" cy="357.6" r="5" class="pad"/>
+<circle cx="134.4" cy="333.6" r="5" class="pad"/>
+<circle cx="134.4" cy="309.6" r="5" class="pad"/>
+<circle cx="134.4" cy="285.6" r="5" class="pad"/>
+<rect x="149.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A2–E2: GND</title></rect>
+<circle cx="158.4" cy="381.6" r="5" class="pad"/>
+<circle cx="158.4" cy="357.6" r="5" class="pad"/>
+<circle cx="158.4" cy="333.6" r="5" class="pad"/>
+<circle cx="158.4" cy="309.6" r="5" class="pad"/>
+<circle cx="158.4" cy="285.6" r="5" class="pad"/>
+<rect x="173.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A3–E3: GND</title></rect>
+<circle cx="182.4" cy="381.6" r="5" class="pad"/>
+<circle cx="182.4" cy="357.6" r="5" class="pad"/>
+<circle cx="182.4" cy="333.6" r="5" class="pad"/>
+<circle cx="182.4" cy="309.6" r="5" class="pad"/>
+<circle cx="182.4" cy="285.6" r="5" class="pad"/>
+<rect x="197.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip hot"><title>strip A4–E4: INA</title></rect>
+<circle cx="206.4" cy="381.6" r="5" class="pad"/>
+<circle cx="206.4" cy="357.6" r="5" class="pad"/>
+<circle cx="206.4" cy="333.6" r="5" class="pad"/>
+<circle cx="206.4" cy="309.6" r="5" class="pad"/>
+<circle cx="206.4" cy="285.6" r="5" class="pad"/>
+<rect x="221.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A5–E5: THA</title></rect>
+<circle cx="230.4" cy="381.6" r="5" class="pad"/>
+<circle cx="230.4" cy="357.6" r="5" class="pad"/>
+<circle cx="230.4" cy="333.6" r="5" class="pad"/>
+<circle cx="230.4" cy="309.6" r="5" class="pad"/>
+<circle cx="230.4" cy="285.6" r="5" class="pad"/>
+<rect x="245.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A6–E6: VNEG</title></rect>
+<circle cx="254.4" cy="381.6" r="5" class="pad"/>
+<circle cx="254.4" cy="357.6" r="5" class="pad"/>
+<circle cx="254.4" cy="333.6" r="5" class="pad"/>
+<circle cx="254.4" cy="309.6" r="5" class="pad"/>
+<circle cx="254.4" cy="285.6" r="5" class="pad"/>
+<rect x="269.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A7–E7: V5</title></rect>
+<circle cx="278.4" cy="381.6" r="5" class="pad"/>
+<circle cx="278.4" cy="357.6" r="5" class="pad"/>
+<circle cx="278.4" cy="333.6" r="5" class="pad"/>
+<circle cx="278.4" cy="309.6" r="5" class="pad"/>
+<circle cx="278.4" cy="285.6" r="5" class="pad"/>
+<rect x="293.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A8–E8: CLRN</title></rect>
+<circle cx="302.4" cy="381.6" r="5" class="pad"/>
+<circle cx="302.4" cy="357.6" r="5" class="pad"/>
+<circle cx="302.4" cy="333.6" r="5" class="pad"/>
+<circle cx="302.4" cy="309.6" r="5" class="pad"/>
+<circle cx="302.4" cy="285.6" r="5" class="pad"/>
+<rect x="317.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A9–E9: V5</title></rect>
+<circle cx="326.4" cy="381.6" r="5" class="pad"/>
+<circle cx="326.4" cy="357.6" r="5" class="pad"/>
+<circle cx="326.4" cy="333.6" r="5" class="pad"/>
+<circle cx="326.4" cy="309.6" r="5" class="pad"/>
+<circle cx="326.4" cy="285.6" r="5" class="pad"/>
+<rect x="341.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A10–E10: STARTD</title></rect>
+<circle cx="350.4" cy="381.6" r="5" class="pad"/>
+<circle cx="350.4" cy="357.6" r="5" class="pad"/>
+<circle cx="350.4" cy="333.6" r="5" class="pad"/>
+<circle cx="350.4" cy="309.6" r="5" class="pad"/>
+<circle cx="350.4" cy="285.6" r="5" class="pad"/>
+<rect x="365.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A11–E11: V5</title></rect>
+<circle cx="374.4" cy="381.6" r="5" class="pad"/>
+<circle cx="374.4" cy="357.6" r="5" class="pad"/>
+<circle cx="374.4" cy="333.6" r="5" class="pad"/>
+<circle cx="374.4" cy="309.6" r="5" class="pad"/>
+<circle cx="374.4" cy="285.6" r="5" class="pad"/>
+<rect x="389.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A12–E12: Q</title></rect>
+<circle cx="398.4" cy="381.6" r="5" class="pad"/>
+<circle cx="398.4" cy="357.6" r="5" class="pad"/>
+<circle cx="398.4" cy="333.6" r="5" class="pad"/>
+<circle cx="398.4" cy="309.6" r="5" class="pad"/>
+<circle cx="398.4" cy="285.6" r="5" class="pad"/>
+<rect x="413.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A13–E13: U3N6</title></rect>
+<circle cx="422.4" cy="381.6" r="5" class="pad"/>
+<circle cx="422.4" cy="357.6" r="5" class="pad"/>
+<circle cx="422.4" cy="333.6" r="5" class="pad"/>
+<circle cx="422.4" cy="309.6" r="5" class="pad"/>
+<circle cx="422.4" cy="285.6" r="5" class="pad"/>
+<rect x="437.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A14–E14: GND</title></rect>
+<circle cx="446.4" cy="381.6" r="5" class="pad"/>
+<circle cx="446.4" cy="357.6" r="5" class="pad"/>
+<circle cx="446.4" cy="333.6" r="5" class="pad"/>
+<circle cx="446.4" cy="309.6" r="5" class="pad"/>
+<circle cx="446.4" cy="285.6" r="5" class="pad"/>
+<rect x="461.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A15–E15: Q</title></rect>
+<circle cx="470.4" cy="381.6" r="5" class="pad"/>
+<circle cx="470.4" cy="357.6" r="5" class="pad"/>
+<circle cx="470.4" cy="333.6" r="5" class="pad"/>
+<circle cx="470.4" cy="309.6" r="5" class="pad"/>
+<circle cx="470.4" cy="285.6" r="5" class="pad"/>
+<rect x="485.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A16–E16: STOPD</title></rect>
+<circle cx="494.4" cy="381.6" r="5" class="pad"/>
+<circle cx="494.4" cy="357.6" r="5" class="pad"/>
+<circle cx="494.4" cy="333.6" r="5" class="pad"/>
+<circle cx="494.4" cy="309.6" r="5" class="pad"/>
+<circle cx="494.4" cy="285.6" r="5" class="pad"/>
+<rect x="509.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A17–E17: CLRN</title></rect>
+<circle cx="518.4" cy="381.6" r="5" class="pad"/>
+<circle cx="518.4" cy="357.6" r="5" class="pad"/>
+<circle cx="518.4" cy="333.6" r="5" class="pad"/>
+<circle cx="518.4" cy="309.6" r="5" class="pad"/>
+<circle cx="518.4" cy="285.6" r="5" class="pad"/>
+<rect x="533.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A18–E18: GND</title></rect>
+<circle cx="542.4" cy="381.6" r="5" class="pad"/>
+<circle cx="542.4" cy="357.6" r="5" class="pad"/>
+<circle cx="542.4" cy="333.6" r="5" class="pad"/>
+<circle cx="542.4" cy="309.6" r="5" class="pad"/>
+<circle cx="542.4" cy="285.6" r="5" class="pad"/>
+<rect x="557.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A19–E19: U4N4</title></rect>
+<circle cx="566.4" cy="381.6" r="5" class="pad"/>
+<circle cx="566.4" cy="357.6" r="5" class="pad"/>
+<circle cx="566.4" cy="333.6" r="5" class="pad"/>
+<circle cx="566.4" cy="309.6" r="5" class="pad"/>
+<circle cx="566.4" cy="285.6" r="5" class="pad"/>
+<rect x="581.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A20–E20: GND</title></rect>
+<circle cx="590.4" cy="381.6" r="5" class="pad"/>
+<circle cx="590.4" cy="357.6" r="5" class="pad"/>
+<circle cx="590.4" cy="333.6" r="5" class="pad"/>
+<circle cx="590.4" cy="309.6" r="5" class="pad"/>
+<circle cx="590.4" cy="285.6" r="5" class="pad"/>
+<rect x="605.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A21–E21: U4N6</title></rect>
+<circle cx="614.4" cy="381.6" r="5" class="pad"/>
+<circle cx="614.4" cy="357.6" r="5" class="pad"/>
+<circle cx="614.4" cy="333.6" r="5" class="pad"/>
+<circle cx="614.4" cy="309.6" r="5" class="pad"/>
+<circle cx="614.4" cy="285.6" r="5" class="pad"/>
+<rect x="629.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A22–E22: GND</title></rect>
+<circle cx="638.4" cy="381.6" r="5" class="pad"/>
+<circle cx="638.4" cy="357.6" r="5" class="pad"/>
+<circle cx="638.4" cy="333.6" r="5" class="pad"/>
+<circle cx="638.4" cy="309.6" r="5" class="pad"/>
+<circle cx="638.4" cy="285.6" r="5" class="pad"/>
+<rect x="653.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A23–E23: SIGB</title></rect>
+<circle cx="662.4" cy="381.6" r="5" class="pad"/>
+<circle cx="662.4" cy="357.6" r="5" class="pad"/>
+<circle cx="662.4" cy="333.6" r="5" class="pad"/>
+<circle cx="662.4" cy="309.6" r="5" class="pad"/>
+<circle cx="662.4" cy="285.6" r="5" class="pad"/>
+<rect x="677.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A24–E24: GND</title></rect>
+<circle cx="686.4" cy="381.6" r="5" class="pad"/>
+<circle cx="686.4" cy="357.6" r="5" class="pad"/>
+<circle cx="686.4" cy="333.6" r="5" class="pad"/>
+<circle cx="686.4" cy="309.6" r="5" class="pad"/>
+<circle cx="686.4" cy="285.6" r="5" class="pad"/>
+<rect x="701.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip hot"><title>strip A25–E25: INB</title></rect>
+<circle cx="710.4" cy="381.6" r="5" class="pad"/>
+<circle cx="710.4" cy="357.6" r="5" class="pad"/>
+<circle cx="710.4" cy="333.6" r="5" class="pad"/>
+<circle cx="710.4" cy="309.6" r="5" class="pad"/>
+<circle cx="710.4" cy="285.6" r="5" class="pad"/>
+<rect x="725.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A26–E26: THB</title></rect>
+<circle cx="734.4" cy="381.6" r="5" class="pad"/>
+<circle cx="734.4" cy="357.6" r="5" class="pad"/>
+<circle cx="734.4" cy="333.6" r="5" class="pad"/>
+<circle cx="734.4" cy="309.6" r="5" class="pad"/>
+<circle cx="734.4" cy="285.6" r="5" class="pad"/>
+<rect x="749.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A27–E27: VNEG</title></rect>
+<circle cx="758.4" cy="381.6" r="5" class="pad"/>
+<circle cx="758.4" cy="357.6" r="5" class="pad"/>
+<circle cx="758.4" cy="333.6" r="5" class="pad"/>
+<circle cx="758.4" cy="309.6" r="5" class="pad"/>
+<circle cx="758.4" cy="285.6" r="5" class="pad"/>
+<rect x="773.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A28–E28: V5</title></rect>
+<circle cx="782.4" cy="381.6" r="5" class="pad"/>
+<circle cx="782.4" cy="357.6" r="5" class="pad"/>
+<circle cx="782.4" cy="333.6" r="5" class="pad"/>
+<circle cx="782.4" cy="309.6" r="5" class="pad"/>
+<circle cx="782.4" cy="285.6" r="5" class="pad"/>
+<rect x="797.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A29–E29: unused</title></rect>
+<circle cx="806.4" cy="381.6" r="5" class="pad"/>
+<circle cx="806.4" cy="357.6" r="5" class="pad"/>
+<circle cx="806.4" cy="333.6" r="5" class="pad"/>
+<circle cx="806.4" cy="309.6" r="5" class="pad"/>
+<circle cx="806.4" cy="285.6" r="5" class="pad"/>
+<rect x="821.4" y="276.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip A30–E30: unused</title></rect>
+<circle cx="830.4" cy="381.6" r="5" class="pad"/>
+<circle cx="830.4" cy="357.6" r="5" class="pad"/>
+<circle cx="830.4" cy="333.6" r="5" class="pad"/>
+<circle cx="830.4" cy="309.6" r="5" class="pad"/>
+<circle cx="830.4" cy="285.6" r="5" class="pad"/>
+<rect x="125.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F1–J1: unused</title></rect>
+<circle cx="134.4" cy="213.6" r="5" class="pad"/>
+<circle cx="134.4" cy="189.6" r="5" class="pad"/>
+<circle cx="134.4" cy="165.6" r="5" class="pad"/>
+<circle cx="134.4" cy="141.6" r="5" class="pad"/>
+<circle cx="134.4" cy="117.6" r="5" class="pad"/>
+<rect x="149.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F2–J2: unused</title></rect>
+<circle cx="158.4" cy="213.6" r="5" class="pad"/>
+<circle cx="158.4" cy="189.6" r="5" class="pad"/>
+<circle cx="158.4" cy="165.6" r="5" class="pad"/>
+<circle cx="158.4" cy="141.6" r="5" class="pad"/>
+<circle cx="158.4" cy="117.6" r="5" class="pad"/>
+<rect x="173.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F3–J3: V5</title></rect>
+<circle cx="182.4" cy="213.6" r="5" class="pad"/>
+<circle cx="182.4" cy="189.6" r="5" class="pad"/>
+<circle cx="182.4" cy="165.6" r="5" class="pad"/>
+<circle cx="182.4" cy="141.6" r="5" class="pad"/>
+<circle cx="182.4" cy="117.6" r="5" class="pad"/>
+<rect x="197.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F4–J4: STARTD</title></rect>
+<circle cx="206.4" cy="213.6" r="5" class="pad"/>
+<circle cx="206.4" cy="189.6" r="5" class="pad"/>
+<circle cx="206.4" cy="165.6" r="5" class="pad"/>
+<circle cx="206.4" cy="141.6" r="5" class="pad"/>
+<circle cx="206.4" cy="117.6" r="5" class="pad"/>
+<rect x="221.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F5–J5: U1N6</title></rect>
+<circle cx="230.4" cy="213.6" r="5" class="pad"/>
+<circle cx="230.4" cy="189.6" r="5" class="pad"/>
+<circle cx="230.4" cy="165.6" r="5" class="pad"/>
+<circle cx="230.4" cy="141.6" r="5" class="pad"/>
+<circle cx="230.4" cy="117.6" r="5" class="pad"/>
+<rect x="245.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F6–J6: U1N5</title></rect>
+<circle cx="254.4" cy="213.6" r="5" class="pad"/>
+<circle cx="254.4" cy="189.6" r="5" class="pad"/>
+<circle cx="254.4" cy="165.6" r="5" class="pad"/>
+<circle cx="254.4" cy="141.6" r="5" class="pad"/>
+<circle cx="254.4" cy="117.6" r="5" class="pad"/>
+<rect x="269.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F7–J7: unused</title></rect>
+<circle cx="278.4" cy="213.6" r="5" class="pad"/>
+<circle cx="278.4" cy="189.6" r="5" class="pad"/>
+<circle cx="278.4" cy="165.6" r="5" class="pad"/>
+<circle cx="278.4" cy="141.6" r="5" class="pad"/>
+<circle cx="278.4" cy="117.6" r="5" class="pad"/>
+<rect x="293.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F8–J8: V5</title></rect>
+<circle cx="302.4" cy="213.6" r="5" class="pad"/>
+<circle cx="302.4" cy="189.6" r="5" class="pad"/>
+<circle cx="302.4" cy="165.6" r="5" class="pad"/>
+<circle cx="302.4" cy="141.6" r="5" class="pad"/>
+<circle cx="302.4" cy="117.6" r="5" class="pad"/>
+<rect x="317.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F9–J9: V5</title></rect>
+<circle cx="326.4" cy="213.6" r="5" class="pad"/>
+<circle cx="326.4" cy="189.6" r="5" class="pad"/>
+<circle cx="326.4" cy="165.6" r="5" class="pad"/>
+<circle cx="326.4" cy="141.6" r="5" class="pad"/>
+<circle cx="326.4" cy="117.6" r="5" class="pad"/>
+<rect x="341.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F10–J10: V5</title></rect>
+<circle cx="350.4" cy="213.6" r="5" class="pad"/>
+<circle cx="350.4" cy="189.6" r="5" class="pad"/>
+<circle cx="350.4" cy="165.6" r="5" class="pad"/>
+<circle cx="350.4" cy="141.6" r="5" class="pad"/>
+<circle cx="350.4" cy="117.6" r="5" class="pad"/>
+<rect x="365.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F11–J11: V5</title></rect>
+<circle cx="374.4" cy="213.6" r="5" class="pad"/>
+<circle cx="374.4" cy="189.6" r="5" class="pad"/>
+<circle cx="374.4" cy="165.6" r="5" class="pad"/>
+<circle cx="374.4" cy="141.6" r="5" class="pad"/>
+<circle cx="374.4" cy="117.6" r="5" class="pad"/>
+<rect x="389.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F12–J12: V5</title></rect>
+<circle cx="398.4" cy="213.6" r="5" class="pad"/>
+<circle cx="398.4" cy="189.6" r="5" class="pad"/>
+<circle cx="398.4" cy="165.6" r="5" class="pad"/>
+<circle cx="398.4" cy="141.6" r="5" class="pad"/>
+<circle cx="398.4" cy="117.6" r="5" class="pad"/>
+<rect x="413.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F13–J13: U3N9</title></rect>
+<circle cx="422.4" cy="213.6" r="5" class="pad"/>
+<circle cx="422.4" cy="189.6" r="5" class="pad"/>
+<circle cx="422.4" cy="165.6" r="5" class="pad"/>
+<circle cx="422.4" cy="141.6" r="5" class="pad"/>
+<circle cx="422.4" cy="117.6" r="5" class="pad"/>
+<rect x="437.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F14–J14: U3N8</title></rect>
+<circle cx="446.4" cy="213.6" r="5" class="pad"/>
+<circle cx="446.4" cy="189.6" r="5" class="pad"/>
+<circle cx="446.4" cy="165.6" r="5" class="pad"/>
+<circle cx="446.4" cy="141.6" r="5" class="pad"/>
+<circle cx="446.4" cy="117.6" r="5" class="pad"/>
+<rect x="461.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F15–J15: GOUT</title></rect>
+<circle cx="470.4" cy="213.6" r="5" class="pad"/>
+<circle cx="470.4" cy="189.6" r="5" class="pad"/>
+<circle cx="470.4" cy="165.6" r="5" class="pad"/>
+<circle cx="470.4" cy="141.6" r="5" class="pad"/>
+<circle cx="470.4" cy="117.6" r="5" class="pad"/>
+<rect x="485.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F16–J16: V5</title></rect>
+<circle cx="494.4" cy="213.6" r="5" class="pad"/>
+<circle cx="494.4" cy="189.6" r="5" class="pad"/>
+<circle cx="494.4" cy="165.6" r="5" class="pad"/>
+<circle cx="494.4" cy="141.6" r="5" class="pad"/>
+<circle cx="494.4" cy="117.6" r="5" class="pad"/>
+<rect x="509.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F17–J17: GND</title></rect>
+<circle cx="518.4" cy="213.6" r="5" class="pad"/>
+<circle cx="518.4" cy="189.6" r="5" class="pad"/>
+<circle cx="518.4" cy="165.6" r="5" class="pad"/>
+<circle cx="518.4" cy="141.6" r="5" class="pad"/>
+<circle cx="518.4" cy="117.6" r="5" class="pad"/>
+<rect x="533.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F18–J18: U4N12</title></rect>
+<circle cx="542.4" cy="213.6" r="5" class="pad"/>
+<circle cx="542.4" cy="189.6" r="5" class="pad"/>
+<circle cx="542.4" cy="165.6" r="5" class="pad"/>
+<circle cx="542.4" cy="141.6" r="5" class="pad"/>
+<circle cx="542.4" cy="117.6" r="5" class="pad"/>
+<rect x="557.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F19–J19: GND</title></rect>
+<circle cx="566.4" cy="213.6" r="5" class="pad"/>
+<circle cx="566.4" cy="189.6" r="5" class="pad"/>
+<circle cx="566.4" cy="165.6" r="5" class="pad"/>
+<circle cx="566.4" cy="141.6" r="5" class="pad"/>
+<circle cx="566.4" cy="117.6" r="5" class="pad"/>
+<rect x="581.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F20–J20: U4N10</title></rect>
+<circle cx="590.4" cy="213.6" r="5" class="pad"/>
+<circle cx="590.4" cy="189.6" r="5" class="pad"/>
+<circle cx="590.4" cy="165.6" r="5" class="pad"/>
+<circle cx="590.4" cy="141.6" r="5" class="pad"/>
+<circle cx="590.4" cy="117.6" r="5" class="pad"/>
+<rect x="605.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F21–J21: GND</title></rect>
+<circle cx="614.4" cy="213.6" r="5" class="pad"/>
+<circle cx="614.4" cy="189.6" r="5" class="pad"/>
+<circle cx="614.4" cy="165.6" r="5" class="pad"/>
+<circle cx="614.4" cy="141.6" r="5" class="pad"/>
+<circle cx="614.4" cy="117.6" r="5" class="pad"/>
+<rect x="629.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F22–J22: U4N8</title></rect>
+<circle cx="638.4" cy="213.6" r="5" class="pad"/>
+<circle cx="638.4" cy="189.6" r="5" class="pad"/>
+<circle cx="638.4" cy="165.6" r="5" class="pad"/>
+<circle cx="638.4" cy="141.6" r="5" class="pad"/>
+<circle cx="638.4" cy="117.6" r="5" class="pad"/>
+<rect x="653.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F23–J23: unused</title></rect>
+<circle cx="662.4" cy="213.6" r="5" class="pad"/>
+<circle cx="662.4" cy="189.6" r="5" class="pad"/>
+<circle cx="662.4" cy="165.6" r="5" class="pad"/>
+<circle cx="662.4" cy="141.6" r="5" class="pad"/>
+<circle cx="662.4" cy="117.6" r="5" class="pad"/>
+<rect x="677.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F24–J24: V5</title></rect>
+<circle cx="686.4" cy="213.6" r="5" class="pad"/>
+<circle cx="686.4" cy="189.6" r="5" class="pad"/>
+<circle cx="686.4" cy="165.6" r="5" class="pad"/>
+<circle cx="686.4" cy="141.6" r="5" class="pad"/>
+<circle cx="686.4" cy="117.6" r="5" class="pad"/>
+<rect x="701.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F25–J25: STOPD</title></rect>
+<circle cx="710.4" cy="213.6" r="5" class="pad"/>
+<circle cx="710.4" cy="189.6" r="5" class="pad"/>
+<circle cx="710.4" cy="165.6" r="5" class="pad"/>
+<circle cx="710.4" cy="141.6" r="5" class="pad"/>
+<circle cx="710.4" cy="117.6" r="5" class="pad"/>
+<rect x="725.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F26–J26: U2N6</title></rect>
+<circle cx="734.4" cy="213.6" r="5" class="pad"/>
+<circle cx="734.4" cy="189.6" r="5" class="pad"/>
+<circle cx="734.4" cy="165.6" r="5" class="pad"/>
+<circle cx="734.4" cy="141.6" r="5" class="pad"/>
+<circle cx="734.4" cy="117.6" r="5" class="pad"/>
+<rect x="749.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F27–J27: U2N5</title></rect>
+<circle cx="758.4" cy="213.6" r="5" class="pad"/>
+<circle cx="758.4" cy="189.6" r="5" class="pad"/>
+<circle cx="758.4" cy="165.6" r="5" class="pad"/>
+<circle cx="758.4" cy="141.6" r="5" class="pad"/>
+<circle cx="758.4" cy="117.6" r="5" class="pad"/>
+<rect x="773.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F28–J28: THB</title></rect>
+<circle cx="782.4" cy="213.6" r="5" class="pad"/>
+<circle cx="782.4" cy="189.6" r="5" class="pad"/>
+<circle cx="782.4" cy="165.6" r="5" class="pad"/>
+<circle cx="782.4" cy="141.6" r="5" class="pad"/>
+<circle cx="782.4" cy="117.6" r="5" class="pad"/>
+<rect x="797.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F29–J29: GND</title></rect>
+<circle cx="806.4" cy="213.6" r="5" class="pad"/>
+<circle cx="806.4" cy="189.6" r="5" class="pad"/>
+<circle cx="806.4" cy="165.6" r="5" class="pad"/>
+<circle cx="806.4" cy="141.6" r="5" class="pad"/>
+<circle cx="806.4" cy="117.6" r="5" class="pad"/>
+<rect x="821.4" y="108.6" width="18.0" height="114.0" rx="9" class="strip"><title>strip F30–J30: GND</title></rect>
+<circle cx="830.4" cy="213.6" r="5" class="pad"/>
+<circle cx="830.4" cy="189.6" r="5" class="pad"/>
+<circle cx="830.4" cy="165.6" r="5" class="pad"/>
+<circle cx="830.4" cy="141.6" r="5" class="pad"/>
+<circle cx="830.4" cy="117.6" r="5" class="pad"/>
+<text x="134.4" y="405.6" class="colno">1</text>
+<text x="134.4" y="93.6" class="colno">1</text>
+<text x="158.4" y="405.6" class="colno">2</text>
+<text x="158.4" y="93.6" class="colno">2</text>
+<text x="182.4" y="405.6" class="colno">3</text>
+<text x="182.4" y="93.6" class="colno">3</text>
+<text x="206.4" y="405.6" class="colno">4</text>
+<text x="206.4" y="93.6" class="colno">4</text>
+<text x="230.4" y="405.6" class="colno">5</text>
+<text x="230.4" y="93.6" class="colno">5</text>
+<text x="254.4" y="405.6" class="colno">6</text>
+<text x="254.4" y="93.6" class="colno">6</text>
+<text x="278.4" y="405.6" class="colno">7</text>
+<text x="278.4" y="93.6" class="colno">7</text>
+<text x="302.4" y="405.6" class="colno">8</text>
+<text x="302.4" y="93.6" class="colno">8</text>
+<text x="326.4" y="405.6" class="colno">9</text>
+<text x="326.4" y="93.6" class="colno">9</text>
+<text x="350.4" y="405.6" class="colno">10</text>
+<text x="350.4" y="93.6" class="colno">10</text>
+<text x="374.4" y="405.6" class="colno">11</text>
+<text x="374.4" y="93.6" class="colno">11</text>
+<text x="398.4" y="405.6" class="colno">12</text>
+<text x="398.4" y="93.6" class="colno">12</text>
+<text x="422.4" y="405.6" class="colno">13</text>
+<text x="422.4" y="93.6" class="colno">13</text>
+<text x="446.4" y="405.6" class="colno">14</text>
+<text x="446.4" y="93.6" class="colno">14</text>
+<text x="470.4" y="405.6" class="colno">15</text>
+<text x="470.4" y="93.6" class="colno">15</text>
+<text x="494.4" y="405.6" class="colno">16</text>
+<text x="494.4" y="93.6" class="colno">16</text>
+<text x="518.4" y="405.6" class="colno">17</text>
+<text x="518.4" y="93.6" class="colno">17</text>
+<text x="542.4" y="405.6" class="colno">18</text>
+<text x="542.4" y="93.6" class="colno">18</text>
+<text x="566.4" y="405.6" class="colno">19</text>
+<text x="566.4" y="93.6" class="colno">19</text>
+<text x="590.4" y="405.6" class="colno">20</text>
+<text x="590.4" y="93.6" class="colno">20</text>
+<text x="614.4" y="405.6" class="colno">21</text>
+<text x="614.4" y="93.6" class="colno">21</text>
+<text x="638.4" y="405.6" class="colno">22</text>
+<text x="638.4" y="93.6" class="colno">22</text>
+<text x="662.4" y="405.6" class="colno">23</text>
+<text x="662.4" y="93.6" class="colno">23</text>
+<text x="686.4" y="405.6" class="colno">24</text>
+<text x="686.4" y="93.6" class="colno">24</text>
+<text x="710.4" y="405.6" class="colno">25</text>
+<text x="710.4" y="93.6" class="colno">25</text>
+<text x="734.4" y="405.6" class="colno">26</text>
+<text x="734.4" y="93.6" class="colno">26</text>
+<text x="758.4" y="405.6" class="colno">27</text>
+<text x="758.4" y="93.6" class="colno">27</text>
+<text x="782.4" y="405.6" class="colno">28</text>
+<text x="782.4" y="93.6" class="colno">28</text>
+<text x="806.4" y="405.6" class="colno">29</text>
+<text x="806.4" y="93.6" class="colno">29</text>
+<text x="830.4" y="405.6" class="colno">30</text>
+<text x="830.4" y="93.6" class="colno">30</text>
+<text x="110.4" y="381.6" class="rowlet">A</text>
+<text x="854.4" y="381.6" class="rowlet">A</text>
+<text x="110.4" y="357.6" class="rowlet">B</text>
+<text x="854.4" y="357.6" class="rowlet">B</text>
+<text x="110.4" y="333.6" class="rowlet">C</text>
+<text x="854.4" y="333.6" class="rowlet">C</text>
+<text x="110.4" y="309.6" class="rowlet">D</text>
+<text x="854.4" y="309.6" class="rowlet">D</text>
+<text x="110.4" y="285.6" class="rowlet">E</text>
+<text x="854.4" y="285.6" class="rowlet">E</text>
+<text x="110.4" y="213.6" class="rowlet">F</text>
+<text x="854.4" y="213.6" class="rowlet">F</text>
+<text x="110.4" y="189.6" class="rowlet">G</text>
+<text x="854.4" y="189.6" class="rowlet">G</text>
+<text x="110.4" y="165.6" class="rowlet">H</text>
+<text x="854.4" y="165.6" class="rowlet">H</text>
+<text x="110.4" y="141.6" class="rowlet">I</text>
+<text x="854.4" y="141.6" class="rowlet">I</text>
+<text x="110.4" y="117.6" class="rowlet">J</text>
+<text x="854.4" y="117.6" class="rowlet">J</text>
+<g class="part mark" data-ref="Rh1"><title>H4: reserved for Rh1 on the back</title><circle cx="206.4" cy="165.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="Rh1"><title>B4: reserved for Rh1 on the back</title><circle cx="206.4" cy="357.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="Cb1"><title>H3: reserved for Cb1 on the back</title><circle cx="182.4" cy="165.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="Cb1"><title>B3: reserved for Cb1 on the back</title><circle cx="182.4" cy="357.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="Rh2"><title>H25: reserved for Rh2 on the back</title><circle cx="710.4" cy="165.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="Rh2"><title>B25: reserved for Rh2 on the back</title><circle cx="710.4" cy="357.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="Cb2"><title>H24: reserved for Cb2 on the back</title><circle cx="686.4" cy="165.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="Cb2"><title>B24: reserved for Cb2 on the back</title><circle cx="686.4" cy="357.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W1"><title>I3: reserved for W1 on the back</title><circle cx="182.4" cy="141.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W1"><title>top + rail, col 3: reserved for W1 on the back</title><circle cx="182.4" cy="69.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W2"><title>C3: reserved for W2 on the back</title><circle cx="182.4" cy="333.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W2"><title>bottom − rail, col 3: reserved for W2 on the back</title><circle cx="182.4" cy="429.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W3"><title>B6: reserved for W3 on the back</title><circle cx="254.4" cy="357.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W3"><title>bottom + rail, col 6: reserved for W3 on the back</title><circle cx="254.4" cy="453.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W4"><title>top + rail, col 7: reserved for W4 on the back</title><circle cx="278.4" cy="69.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W4"><title>C7: reserved for W4 on the back</title><circle cx="278.4" cy="333.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W5"><title>D1: reserved for W5 on the back</title><circle cx="134.4" cy="309.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W5"><title>D5: reserved for W5 on the back</title><circle cx="230.4" cy="309.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W6"><title>I4: reserved for W6 on the back</title><circle cx="206.4" cy="141.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W6"><title>C10: reserved for W6 on the back</title><circle cx="350.4" cy="333.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W8"><title>B9: reserved for W8 on the back</title><circle cx="326.4" cy="357.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W8"><title>G9: reserved for W8 on the back</title><circle cx="326.4" cy="189.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W9"><title>B11: reserved for W9 on the back</title><circle cx="374.4" cy="357.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W9"><title>G11: reserved for W9 on the back</title><circle cx="374.4" cy="189.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W10"><title>B12: reserved for W10 on the back</title><circle cx="398.4" cy="357.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W10"><title>B15: reserved for W10 on the back</title><circle cx="470.4" cy="357.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W11"><title>bottom − rail, col 13: reserved for W11 on the back</title><circle cx="422.4" cy="429.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W11"><title>top − rail, col 13: reserved for W11 on the back</title><circle cx="422.4" cy="45.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W13"><title>C8: reserved for W13 on the back</title><circle cx="302.4" cy="333.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W13"><title>C17: reserved for W13 on the back</title><circle cx="518.4" cy="333.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W14"><title>I16: reserved for W14 on the back</title><circle cx="494.4" cy="141.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W14"><title>top + rail, col 16: reserved for W14 on the back</title><circle cx="494.4" cy="69.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W15"><title>I17: reserved for W15 on the back</title><circle cx="518.4" cy="141.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W15"><title>top − rail, col 17: reserved for W15 on the back</title><circle cx="518.4" cy="45.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W21"><title>I25: reserved for W21 on the back</title><circle cx="710.4" cy="141.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W21"><title>B16: reserved for W21 on the back</title><circle cx="494.4" cy="357.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W22"><title>A24: reserved for W22 on the back</title><circle cx="686.4" cy="381.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W22"><title>bottom − rail, col 24: reserved for W22 on the back</title><circle cx="686.4" cy="429.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W24"><title>B27: reserved for W24 on the back</title><circle cx="758.4" cy="357.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W24"><title>bottom + rail, col 27: reserved for W24 on the back</title><circle cx="758.4" cy="453.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W25"><title>D26: reserved for W25 on the back</title><circle cx="734.4" cy="309.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W25"><title>G28: reserved for W25 on the back</title><circle cx="782.4" cy="189.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W26"><title>top + rail, col 28: reserved for W26 on the back</title><circle cx="782.4" cy="69.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W26"><title>C28: reserved for W26 on the back</title><circle cx="782.4" cy="333.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W27"><title>I30: reserved for W27 on the back</title><circle cx="830.4" cy="141.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="W27"><title>top − rail, col 30: reserved for W27 on the back</title><circle cx="830.4" cy="45.6" r="7.5" class="backmark"/></g>
+<g class="part mark" data-ref="E1"><title>top + rail, col 1: reserved for E1 on the back</title><circle cx="134.4" cy="69.6" r="7.5" class="backmark ext"/></g>
+<g class="part mark" data-ref="E2"><title>top − rail, col 1: reserved for E2 on the back</title><circle cx="134.4" cy="45.6" r="7.5" class="backmark ext"/></g>
+<g class="part mark" data-ref="E3"><title>bottom + rail, col 1: reserved for E3 on the back</title><circle cx="134.4" cy="453.6" r="7.5" class="backmark ext"/></g>
+<g class="part mark" data-ref="E4"><title>C4: reserved for E4 on the back</title><circle cx="206.4" cy="333.6" r="7.5" class="backmark ext"/></g>
+<g class="part mark" data-ref="E5"><title>bottom − rail, col 4: reserved for E5 on the back</title><circle cx="206.4" cy="429.6" r="7.5" class="backmark ext"/></g>
+<g class="part mark" data-ref="E6"><title>B23: reserved for E6 on the back</title><circle cx="662.4" cy="357.6" r="7.5" class="backmark ext"/></g>
+<g class="part mark" data-ref="E7"><title>bottom − rail, col 23: reserved for E7 on the back</title><circle cx="662.4" cy="429.6" r="7.5" class="backmark ext"/></g>
+<g class="part mark" data-ref="E8"><title>I15: reserved for E8 on the back</title><circle cx="470.4" cy="141.6" r="7.5" class="backmark ext"/></g>
+<g class="part mark" data-ref="E9"><title>top − rail, col 15: reserved for E9 on the back</title><circle cx="470.4" cy="45.6" r="7.5" class="backmark ext"/></g>
+<g class="part link" data-ref="W7"><title>W7 (top): I8 to top + rail, col 8, U3 VCC (pin 14) to +5 V rail</title><path d="M302.4,141.6 Q312.5,105.6 302.4,69.6" class="hit"/><path d="M302.4,141.6 Q312.5,105.6 302.4,69.6" class="wire"/></g>
+<g class="part link" data-ref="W12"><title>W12 (top): A14 to bottom − rail, col 14, U3 ground (pin 7) to ground rail</title><path d="M446.4,381.6 Q453.1,405.6 446.4,429.6" class="hit"/><path d="M446.4,381.6 Q453.1,405.6 446.4,429.6" class="wire"/></g>
+<g class="part link" data-ref="W16"><title>W16 (top): A18 to bottom − rail, col 18, U4 spare input (pin 3) to ground</title><path d="M542.4,381.6 Q549.1,405.6 542.4,429.6" class="hit"/><path d="M542.4,381.6 Q549.1,405.6 542.4,429.6" class="wire"/></g>
+<g class="part link" data-ref="W17"><title>W17 (top): J19 to top − rail, col 19, U4 spare input (pin 11) to ground</title><path d="M566.4,117.6 Q576.5,81.6 566.4,45.6" class="hit"/><path d="M566.4,117.6 Q576.5,81.6 566.4,45.6" class="wire"/></g>
+<g class="part link" data-ref="W18"><title>W18 (top): A20 to bottom − rail, col 20, U4 spare input (pin 5) to ground</title><path d="M590.4,381.6 Q597.1,405.6 590.4,429.6" class="hit"/><path d="M590.4,381.6 Q597.1,405.6 590.4,429.6" class="wire"/></g>
+<g class="part link" data-ref="W19"><title>W19 (top): J21 to top − rail, col 21, U4 spare input (pin 9) to ground</title><path d="M614.4,117.6 Q624.5,81.6 614.4,45.6" class="hit"/><path d="M614.4,117.6 Q624.5,81.6 614.4,45.6" class="wire"/></g>
+<g class="part link" data-ref="W20"><title>W20 (top): A22 to bottom − rail, col 22, U4 ground (pin 7) to ground rail</title><path d="M638.4,381.6 Q645.1,405.6 638.4,429.6" class="hit"/><path d="M638.4,381.6 Q645.1,405.6 638.4,429.6" class="wire"/></g>
+<g class="part link" data-ref="W23"><title>W23 (top): I24 to top + rail, col 24, U2 V+ (pin 8) to +5 V rail</title><path d="M686.4,141.6 Q696.5,105.6 686.4,69.6" class="hit"/><path d="M686.4,141.6 Q696.5,105.6 686.4,69.6" class="wire"/></g>
+<g class="part elec" data-ref="C5v"><title>C5v 10 µF: + → top + rail, col 5, - → top − rail, col 5 — +5 V rail, rail to rail.</title>
+<circle cx="230.4" cy="57.6" r="23.6" class="body elec"/>
+<path d="M210.7,44.6 A23.6,23.6 0 0,1 250.1,44.6 Z" class="stripe"/>
+<circle cx="230.4" cy="69.6" r="3.3" class="solder"/>
+<circle cx="230.4" cy="45.6" r="3.3" class="solder"/>
+<text x="230.4" y="76.8" class="plus">+</text>
+</g>
+<g class="part dip8 hot" data-ref="U1"><title>U1 LM311P: 1 → E3, 2 → E4, 3 → E5, 4 → E6, 5 → F6, 6 → F5, 7 → F4, 8 → F3 — START comparator. Notch toward the left (column 1). Pin 1 is E3. Pins 5 and 6 stay empty.</title>
+<rect x="172.0" y="219.4" width="92.8" height="60.5" rx="3" class="ic"/>
+<path d="M172.0,241.9 A7,7 0 0,1 172.0,257.3" class="notch"/>
+<text x="218.4" y="249.6" class="ictext">U1 LM311P</text>
+<circle cx="182.4" cy="285.6" r="3.3" class="solder"/>
+<text x="182.4" y="270.7" class="pinnum">1</text>
+<circle cx="206.4" cy="285.6" r="3.3" class="solder"/>
+<text x="206.4" y="270.7" class="pinnum">2</text>
+<circle cx="230.4" cy="285.6" r="3.3" class="solder"/>
+<text x="230.4" y="270.7" class="pinnum">3</text>
+<circle cx="254.4" cy="285.6" r="3.3" class="solder"/>
+<text x="254.4" y="270.7" class="pinnum">4</text>
+<circle cx="254.4" cy="213.6" r="3.3" class="solder"/>
+<text x="254.4" y="228.5" class="pinnum">5</text>
+<circle cx="230.4" cy="213.6" r="3.3" class="solder"/>
+<text x="230.4" y="228.5" class="pinnum">6</text>
+<circle cx="206.4" cy="213.6" r="3.3" class="solder"/>
+<text x="206.4" y="228.5" class="pinnum">7</text>
+<circle cx="182.4" cy="213.6" r="3.3" class="solder"/>
+<text x="182.4" y="228.5" class="pinnum">8</text>
+</g>
+<g class="part rstand hot" data-ref="R1"><title>R1 49.9 Ω: 1 → D4, 2 → D3 — START 50 Ω termination. Stands on D4; its lead loops to D3.</title>
+<line x1="206.4" y1="309.6" x2="182.4" y2="309.6" class="lead loop"/>
+<circle cx="206.4" cy="309.6" r="3.3" class="solder"/>
+<circle cx="182.4" cy="309.6" r="3.3" class="solder"/>
+<circle cx="206.4" cy="309.6" r="11.8" class="body res"/>
+</g>
+<g class="part rstand" data-ref="Rp1"><title>Rp1 1 kΩ: 1 → G4, 2 → G3 — Output pull-up. Stands on G4; its lead loops to G3.</title>
+<line x1="206.4" y1="189.6" x2="182.4" y2="189.6" class="lead loop"/>
+<circle cx="206.4" cy="189.6" r="3.3" class="solder"/>
+<circle cx="182.4" cy="189.6" r="3.3" class="solder"/>
+<circle cx="206.4" cy="189.6" r="11.8" class="body res"/>
+</g>
+<g class="part rstand" data-ref="R2"><title>R2 470 kΩ: 1 → B7, 2 → B5 — Top of the START threshold divider. Stands on B7; its lead arches over B6 to B5 (keep it clear of B6).</title>
+<line x1="278.4" y1="357.6" x2="230.4" y2="357.6" class="lead loop"/>
+<circle cx="278.4" cy="357.6" r="3.3" class="solder"/>
+<circle cx="230.4" cy="357.6" r="3.3" class="solder"/>
+<circle cx="278.4" cy="357.6" r="11.8" class="body res"/>
+</g>
+<g class="part disc" data-ref="C1"><title>C1 100 nF: 1 → A5, 2 → bottom − rail, col 5 — Holds the START threshold steady. Required: the divider is high impedance.</title>
+<line x1="230.4" y1="381.6" x2="230.4" y2="429.6" class="lead"/>
+<rect x="218.6" y="382.0" width="23.6" height="47.2" rx="4" class="body cap"/>
+<circle cx="230.4" cy="381.6" r="3.3" class="solder"/>
+<circle cx="230.4" cy="429.6" r="3.3" class="solder"/>
+<text x="230.4" y="401.0" class="inlbl" transform="rotate(-90 230.4 405.6)">C1</text><text x="230.4" y="410.8" class="inlbl code" transform="rotate(-90 230.4 405.6)">104</text>
+</g>
+<g class="part disc" data-ref="Cn1"><title>Cn1 100 nF: 1 → A6, 2 → bottom − rail, col 6 — U1 −5 V bypass.</title>
+<line x1="254.4" y1="381.6" x2="254.4" y2="429.6" class="lead"/>
+<rect x="242.6" y="382.0" width="23.6" height="47.2" rx="4" class="body cap"/>
+<circle cx="254.4" cy="381.6" r="3.3" class="solder"/>
+<circle cx="254.4" cy="429.6" r="3.3" class="solder"/>
+<text x="254.4" y="401.0" class="inlbl" transform="rotate(-90 254.4 405.6)">Cn1</text><text x="254.4" y="410.8" class="inlbl code" transform="rotate(-90 254.4 405.6)">104</text>
+</g>
+<g class="part trim" data-ref="RV1"><title>RV1 100 kΩ 64W: 1 → A1, W → A2, 3 → A3 — START threshold, 0-877 mV. Wired as a variable resistor: the wiper is bridged to pin 3 (ground). Measure the threshold at U1 pin 3 (A5-D5) while you turn it.</title>
+<rect x="113.5" y="358.9" width="89.8" height="45.4" rx="3" class="trimbody"/>
+<circle cx="190.1" cy="381.6" r="10.4" class="screw"/>
+<circle cx="134.4" cy="381.6" r="3.3" class="solder"/>
+<circle cx="158.4" cy="381.6" r="3.3" class="solder"/>
+<circle cx="182.4" cy="381.6" r="3.3" class="solder"/>
+<text x="152.4" y="366.6" class="ictext small">RV1</text>
+</g>
+<g class="part dip14" data-ref="U3"><title>U3 SN74LS74AN: 1 → E8, 2 → E9, 3 → E10, 4 → E11, 5 → E12, 6 → E13, 7 → E14, 8 → F14, 9 → F13, 10 → F12, 11 → F11, 12 → F10, 13 → F9, 14 → F8 — Notch toward the left. Pin 1 is E8. Only the first flip-flop is used; the second one&#x27;s inputs (pins 10-13) are tied to +5 V by the bridges on row J.</title>
+<rect x="292.0" y="219.4" width="164.8" height="60.5" rx="3" class="ic"/>
+<path d="M292.0,241.9 A7,7 0 0,1 292.0,257.3" class="notch"/>
+<text x="374.4" y="249.6" class="ictext">U3 SN74LS74AN</text>
+<circle cx="302.4" cy="285.6" r="3.3" class="solder"/>
+<text x="302.4" y="270.7" class="pinnum">1</text>
+<circle cx="326.4" cy="285.6" r="3.3" class="solder"/>
+<text x="326.4" y="270.7" class="pinnum">2</text>
+<circle cx="350.4" cy="285.6" r="3.3" class="solder"/>
+<text x="350.4" y="270.7" class="pinnum">3</text>
+<circle cx="374.4" cy="285.6" r="3.3" class="solder"/>
+<text x="374.4" y="270.7" class="pinnum">4</text>
+<circle cx="398.4" cy="285.6" r="3.3" class="solder"/>
+<text x="398.4" y="270.7" class="pinnum">5</text>
+<circle cx="422.4" cy="285.6" r="3.3" class="solder"/>
+<text x="422.4" y="270.7" class="pinnum">6</text>
+<circle cx="446.4" cy="285.6" r="3.3" class="solder"/>
+<text x="446.4" y="270.7" class="pinnum">7</text>
+<circle cx="446.4" cy="213.6" r="3.3" class="solder"/>
+<text x="446.4" y="228.5" class="pinnum">8</text>
+<circle cx="422.4" cy="213.6" r="3.3" class="solder"/>
+<text x="422.4" y="228.5" class="pinnum">9</text>
+<circle cx="398.4" cy="213.6" r="3.3" class="solder"/>
+<text x="398.4" y="228.5" class="pinnum">10</text>
+<circle cx="374.4" cy="213.6" r="3.3" class="solder"/>
+<text x="374.4" y="228.5" class="pinnum">11</text>
+<circle cx="350.4" cy="213.6" r="3.3" class="solder"/>
+<text x="350.4" y="228.5" class="pinnum">12</text>
+<circle cx="326.4" cy="213.6" r="3.3" class="solder"/>
+<text x="326.4" y="228.5" class="pinnum">13</text>
+<circle cx="302.4" cy="213.6" r="3.3" class="solder"/>
+<text x="302.4" y="228.5" class="pinnum">14</text>
+</g>
+<g class="part disc" data-ref="Cb3"><title>Cb3 100 nF: 1 → J9, 2 → top − rail, col 9 — U3 bypass. Stands from J9 to the outer blue rail, over the red rail.</title>
+<line x1="326.4" y1="117.6" x2="326.4" y2="45.6" class="lead"/>
+<rect x="314.6" y="58.0" width="23.6" height="47.2" rx="4" class="body cap"/>
+<circle cx="326.4" cy="117.6" r="3.3" class="solder"/>
+<circle cx="326.4" cy="45.6" r="3.3" class="solder"/>
+<text x="326.4" y="77.0" class="inlbl" transform="rotate(-90 326.4 81.6)">Cb3</text><text x="326.4" y="86.8" class="inlbl code" transform="rotate(-90 326.4 81.6)">104</text>
+</g>
+<g class="part rflat" data-ref="R7"><title>R7 33 Ω: 1 → D15, 2 → G15 — Series back-termination for the gate output coax. Lies flat across the channel, over E15 and F15.</title>
+<line x1="470.4" y1="309.6" x2="470.4" y2="189.6" class="lead"/>
+<rect x="459.5" y="219.8" width="21.7" height="59.5" rx="5" class="body res"/>
+<circle cx="470.4" cy="309.6" r="3.3" class="solder"/>
+<circle cx="470.4" cy="189.6" r="3.3" class="solder"/>
+<text x="470.4" y="249.6" class="inlbl" transform="rotate(-90 470.4 249.6)">R7</text>
+</g>
+<g class="part dip14" data-ref="U4"><title>U4 SN74LS04N: 1 → E16, 2 → E17, 3 → E18, 4 → E19, 5 → E20, 6 → E21, 7 → E22, 8 → F22, 9 → F21, 10 → F20, 11 → F19, 12 → F18, 13 → F17, 14 → F16 — Notch toward the left. Pin 1 is E16. Only the first inverter (pins 1-2) is used; the five spare inputs are wired to ground.</title>
+<rect x="484.0" y="219.4" width="164.8" height="60.5" rx="3" class="ic"/>
+<path d="M484.0,241.9 A7,7 0 0,1 484.0,257.3" class="notch"/>
+<text x="566.4" y="249.6" class="ictext">U4 SN74LS04N</text>
+<circle cx="494.4" cy="285.6" r="3.3" class="solder"/>
+<text x="494.4" y="270.7" class="pinnum">1</text>
+<circle cx="518.4" cy="285.6" r="3.3" class="solder"/>
+<text x="518.4" y="270.7" class="pinnum">2</text>
+<circle cx="542.4" cy="285.6" r="3.3" class="solder"/>
+<text x="542.4" y="270.7" class="pinnum">3</text>
+<circle cx="566.4" cy="285.6" r="3.3" class="solder"/>
+<text x="566.4" y="270.7" class="pinnum">4</text>
+<circle cx="590.4" cy="285.6" r="3.3" class="solder"/>
+<text x="590.4" y="270.7" class="pinnum">5</text>
+<circle cx="614.4" cy="285.6" r="3.3" class="solder"/>
+<text x="614.4" y="270.7" class="pinnum">6</text>
+<circle cx="638.4" cy="285.6" r="3.3" class="solder"/>
+<text x="638.4" y="270.7" class="pinnum">7</text>
+<circle cx="638.4" cy="213.6" r="3.3" class="solder"/>
+<text x="638.4" y="228.5" class="pinnum">8</text>
+<circle cx="614.4" cy="213.6" r="3.3" class="solder"/>
+<text x="614.4" y="228.5" class="pinnum">9</text>
+<circle cx="590.4" cy="213.6" r="3.3" class="solder"/>
+<text x="590.4" y="228.5" class="pinnum">10</text>
+<circle cx="566.4" cy="213.6" r="3.3" class="solder"/>
+<text x="566.4" y="228.5" class="pinnum">11</text>
+<circle cx="542.4" cy="213.6" r="3.3" class="solder"/>
+<text x="542.4" y="228.5" class="pinnum">12</text>
+<circle cx="518.4" cy="213.6" r="3.3" class="solder"/>
+<text x="518.4" y="228.5" class="pinnum">13</text>
+<circle cx="494.4" cy="213.6" r="3.3" class="solder"/>
+<text x="494.4" y="228.5" class="pinnum">14</text>
+</g>
+<g class="part disc" data-ref="Cb4"><title>Cb4 100 nF: 1 → J16, 2 → J17 — U4 bypass.</title>
+<line x1="494.4" y1="117.6" x2="518.4" y2="117.6" class="lead"/>
+<rect x="482.8" y="105.8" width="47.2" height="23.6" rx="4" class="body cap"/>
+<circle cx="494.4" cy="117.6" r="3.3" class="solder"/>
+<circle cx="518.4" cy="117.6" r="3.3" class="solder"/>
+</g>
+<g class="part dip8 hot" data-ref="U2"><title>U2 LM311P: 1 → E24, 2 → E25, 3 → E26, 4 → E27, 5 → F27, 6 → F26, 7 → F25, 8 → F24 — STOP comparator. Notch toward the left. Pin 1 is E24. Pins 5 and 6 stay empty.</title>
+<rect x="676.0" y="219.4" width="92.8" height="60.5" rx="3" class="ic"/>
+<path d="M676.0,241.9 A7,7 0 0,1 676.0,257.3" class="notch"/>
+<text x="722.4" y="249.6" class="ictext">U2 LM311P</text>
+<circle cx="686.4" cy="285.6" r="3.3" class="solder"/>
+<text x="686.4" y="270.7" class="pinnum">1</text>
+<circle cx="710.4" cy="285.6" r="3.3" class="solder"/>
+<text x="710.4" y="270.7" class="pinnum">2</text>
+<circle cx="734.4" cy="285.6" r="3.3" class="solder"/>
+<text x="734.4" y="270.7" class="pinnum">3</text>
+<circle cx="758.4" cy="285.6" r="3.3" class="solder"/>
+<text x="758.4" y="270.7" class="pinnum">4</text>
+<circle cx="758.4" cy="213.6" r="3.3" class="solder"/>
+<text x="758.4" y="228.5" class="pinnum">5</text>
+<circle cx="734.4" cy="213.6" r="3.3" class="solder"/>
+<text x="734.4" y="228.5" class="pinnum">6</text>
+<circle cx="710.4" cy="213.6" r="3.3" class="solder"/>
+<text x="710.4" y="228.5" class="pinnum">7</text>
+<circle cx="686.4" cy="213.6" r="3.3" class="solder"/>
+<text x="686.4" y="228.5" class="pinnum">8</text>
+</g>
+<g class="part disc hot" data-ref="Cc"><title>Cc 100 nF: 1 → C23, 2 → C25 — STOP coupling capacitor: blocks the receiver output&#x27;s 2.6 V DC level. Leads 0.2 in apart, body over C24.</title>
+<line x1="662.4" y1="333.6" x2="710.4" y2="333.6" class="lead"/>
+<rect x="662.8" y="321.8" width="47.2" height="23.6" rx="4" class="body cap"/>
+<circle cx="662.4" cy="333.6" r="3.3" class="solder"/>
+<circle cx="710.4" cy="333.6" r="3.3" class="solder"/>
+<text x="686.4" y="329.0" class="inlbl">Cc</text><text x="686.4" y="338.8" class="inlbl code">104</text>
+</g>
+<g class="part rstand hot" data-ref="R4"><title>R4 49.9 Ω: 1 → D25, 2 → D24 — STOP 50 Ω termination. Stands on D25; its lead loops to D24.</title>
+<line x1="710.4" y1="309.6" x2="686.4" y2="309.6" class="lead loop"/>
+<circle cx="710.4" cy="309.6" r="3.3" class="solder"/>
+<circle cx="686.4" cy="309.6" r="3.3" class="solder"/>
+<circle cx="710.4" cy="309.6" r="11.8" class="body res"/>
+</g>
+<g class="part rstand" data-ref="Rp2"><title>Rp2 1 kΩ: 1 → G25, 2 → G24 — Output pull-up. Stands on G25; its lead loops to G24.</title>
+<line x1="710.4" y1="189.6" x2="686.4" y2="189.6" class="lead loop"/>
+<circle cx="710.4" cy="189.6" r="3.3" class="solder"/>
+<circle cx="686.4" cy="189.6" r="3.3" class="solder"/>
+<circle cx="710.4" cy="189.6" r="11.8" class="body res"/>
+</g>
+<g class="part rstand" data-ref="R5"><title>R5 470 kΩ: 1 → B28, 2 → B26 — Top of the STOP threshold divider. Stands on B28; its lead arches over B27 to B26 (keep it clear of B27).</title>
+<line x1="782.4" y1="357.6" x2="734.4" y2="357.6" class="lead loop"/>
+<circle cx="782.4" cy="357.6" r="3.3" class="solder"/>
+<circle cx="734.4" cy="357.6" r="3.3" class="solder"/>
+<circle cx="782.4" cy="357.6" r="11.8" class="body res"/>
+</g>
+<g class="part disc" data-ref="C2"><title>C2 100 nF: 1 → A26, 2 → bottom − rail, col 26 — Holds the STOP threshold steady. Required.</title>
+<line x1="734.4" y1="381.6" x2="734.4" y2="429.6" class="lead"/>
+<rect x="722.6" y="382.0" width="23.6" height="47.2" rx="4" class="body cap"/>
+<circle cx="734.4" cy="381.6" r="3.3" class="solder"/>
+<circle cx="734.4" cy="429.6" r="3.3" class="solder"/>
+<text x="734.4" y="401.0" class="inlbl" transform="rotate(-90 734.4 405.6)">C2</text><text x="734.4" y="410.8" class="inlbl code" transform="rotate(-90 734.4 405.6)">104</text>
+</g>
+<g class="part disc" data-ref="Cn2"><title>Cn2 100 nF: 1 → A27, 2 → bottom − rail, col 27 — U2 −5 V bypass.</title>
+<line x1="758.4" y1="381.6" x2="758.4" y2="429.6" class="lead"/>
+<rect x="746.6" y="382.0" width="23.6" height="47.2" rx="4" class="body cap"/>
+<circle cx="758.4" cy="381.6" r="3.3" class="solder"/>
+<circle cx="758.4" cy="429.6" r="3.3" class="solder"/>
+<text x="758.4" y="401.0" class="inlbl" transform="rotate(-90 758.4 405.6)">Cn2</text><text x="758.4" y="410.8" class="inlbl code" transform="rotate(-90 758.4 405.6)">104</text>
+</g>
+<g class="part trim" data-ref="RV2"><title>RV2 100 kΩ 64W: 1 → J28, W → J29, 3 → J30 — STOP threshold, 0-877 mV. Wiper bridged to pin 3 (ground). Measure at U2 pin 3 (A26-D26).</title>
+<rect x="761.5" y="94.9" width="89.8" height="45.4" rx="3" class="trimbody"/>
+<circle cx="838.1" cy="117.6" r="10.4" class="screw"/>
+<circle cx="782.4" cy="117.6" r="3.3" class="solder"/>
+<circle cx="806.4" cy="117.6" r="3.3" class="solder"/>
+<circle cx="830.4" cy="117.6" r="3.3" class="solder"/>
+<text x="800.4" y="102.6" class="ictext small">RV2</text>
+</g>
+<text x="295.4" y="105.6" class="lbl wlab" data-ref="W7">W7</text>
+<text x="461.2" y="396.0" class="lbl wlab" data-ref="W12">W12</text>
+<text x="557.2" y="396.0" class="lbl wlab" data-ref="W16">W16</text>
+<text x="583.4" y="81.6" class="lbl wlab" data-ref="W17">W17</text>
+<text x="605.2" y="396.0" class="lbl wlab" data-ref="W18">W18</text>
+<text x="631.4" y="81.6" class="lbl wlab" data-ref="W19">W19</text>
+<text x="653.2" y="396.0" class="lbl wlab" data-ref="W20">W20</text>
+<text x="703.4" y="105.6" class="lbl wlab" data-ref="W23">W23</text>
+<text x="230.4" y="25.1" class="lbl ref" data-ref="C5v">C5v</text>
+<text x="231.4" y="332.7" class="lbl ref" data-ref="R1">R1</text>
+<text x="234.4" y="189.6" class="lbl ref" data-ref="Rp1">Rp1</text>
+<text x="260.3" y="334.5" class="lbl ref" data-ref="R2">R2</text>
+<text x="456.8" y="117.6" class="lbl ref" data-ref="Cb4">Cb4 104</text>
+<text x="735.4" y="332.7" class="lbl ref" data-ref="R4">R4</text>
+<text x="738.4" y="189.6" class="lbl ref" data-ref="Rp2">Rp2</text>
+<text x="764.3" y="334.5" class="lbl ref" data-ref="R5">R5</text>
+</svg>

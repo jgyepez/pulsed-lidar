@@ -1,0 +1,12 @@
+__pycache__/
+.DS_Store
+*.raw
+*.log
+*.aux
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+figures/*_600dpi.png
+sims/boxcar_input.txt
+code/calibration/cal.json
